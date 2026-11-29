@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:47:27.854Z",
+  "generatedAt": "2026-11-29T01:07:17.976Z",
   "matches": [
     {
       "id": 171807,
@@ -10,9 +10,9 @@
       "matchType": "Domestic",
       "dayNight": false,
       "battingTeamId": 1759,
-      "state": "In Progress",
-      "stateTitle": "In Progress",
-      "status": "Day 3: 1st Session - Boland trail by 452 runs",
+      "state": "Stumps",
+      "stateTitle": "Stumps",
+      "status": "Day 3: Stumps - Boland trail by 245 runs",
       "startTime": 1795680000000,
       "endTime": 1795964400000,
       "venue": {
@@ -45,9 +45,15 @@
         "team2": [
           {
             "id": 2,
-            "runs": 151,
+            "runs": 320,
+            "wickets": 10,
+            "overs": 104.5
+          },
+          {
+            "id": 3,
+            "runs": 38,
             "wickets": 1,
-            "overs": 30.6
+            "overs": 12.6
           }
         ]
       },
@@ -288,10 +294,10 @@
       "format": "TEST",
       "matchType": "Domestic",
       "dayNight": false,
-      "battingTeamId": 155,
-      "state": "Innings Break",
-      "stateTitle": "Ings Break",
-      "status": "Day 3: Innings Break - Warriors lead by 293 runs",
+      "battingTeamId": 90,
+      "state": "Stumps",
+      "stateTitle": "Stumps",
+      "status": "Day 3: Stumps - Dolphins need 267 runs",
       "startTime": 1795680000000,
       "endTime": 1795964400000,
       "venue": {
@@ -333,6 +339,12 @@
             "runs": 145,
             "wickets": 10,
             "overs": 59.4
+          },
+          {
+            "id": 4,
+            "runs": 27,
+            "wickets": null,
+            "overs": 10.6
           }
         ]
       },
@@ -561,10 +573,10 @@
       "format": "TEST",
       "matchType": "Domestic",
       "dayNight": false,
-      "battingTeamId": 313,
-      "state": "Stumps",
-      "stateTitle": "Stumps",
-      "status": "Day 2: Stumps - Central Districts lead by 99 runs",
+      "battingTeamId": 294,
+      "state": "In Progress",
+      "stateTitle": "In Progress",
+      "status": "Day 3: 2nd Session - Northern Districts need 127 runs",
       "startTime": 1795728600000,
       "endTime": 1796013000000,
       "venue": {
@@ -595,9 +607,9 @@
           },
           {
             "id": 3,
-            "runs": 69,
-            "wickets": 3,
-            "overs": 23.6
+            "runs": 115,
+            "wickets": 10,
+            "overs": 43.6
           }
         ],
         "team2": [
@@ -606,6 +618,12 @@
             "runs": 164,
             "wickets": 10,
             "overs": 71.2
+          },
+          {
+            "id": 4,
+            "runs": 19,
+            "wickets": 2,
+            "overs": 7.6
           }
         ]
       },
@@ -769,9 +787,9 @@
       "matchType": "Domestic",
       "dayNight": false,
       "battingTeamId": 314,
-      "state": "Stumps",
-      "stateTitle": "Stumps",
-      "status": "Day 2: Stumps - Wellington lead by 56 runs",
+      "state": "In Progress",
+      "stateTitle": "In Progress",
+      "status": "Day 3: 2nd Session - Wellington lead by 154 runs",
       "startTime": 1795728600000,
       "endTime": 1796013000000,
       "venue": {
@@ -802,9 +820,9 @@
           },
           {
             "id": 3,
-            "runs": 47,
-            "wickets": 3,
-            "overs": 12.6
+            "runs": 145,
+            "wickets": 4,
+            "overs": 47.6
           }
         ],
         "team2": [
@@ -976,9 +994,9 @@
       "matchType": "International",
       "dayNight": false,
       "battingTeamId": 2,
-      "state": "Stumps",
-      "stateTitle": "Stumps",
-      "status": "Day 2: Stumps - India trail by 240 runs",
+      "state": "In Progress",
+      "stateTitle": "In Progress",
+      "status": "Day 3: 2nd Session - India trail by 137 runs",
       "startTime": 1795730400000,
       "endTime": 1796101200000,
       "venue": {
@@ -1011,9 +1029,9 @@
         "team2": [
           {
             "id": 2,
-            "runs": 116,
-            "wickets": 6,
-            "overs": 45.6
+            "runs": 219,
+            "wickets": 8,
+            "overs": 75.5
           }
         ]
       },
@@ -1213,9 +1231,9 @@
       "matchType": "Domestic",
       "dayNight": false,
       "battingTeamId": 186,
-      "state": "Stumps",
-      "stateTitle": "Stumps",
-      "status": "Day 1: Stumps - Auckland trail by 263 runs",
+      "state": "Innings Break",
+      "stateTitle": "Ings Break",
+      "status": "Day 2: Innings Break - Auckland trail by 162 runs",
       "startTime": 1795815000000,
       "endTime": 1796099400000,
       "venue": {
@@ -1248,9 +1266,9 @@
         "team2": [
           {
             "id": 2,
-            "runs": 26,
-            "wickets": 4,
-            "overs": 16.6
+            "runs": 127,
+            "wickets": 10,
+            "overs": 50.1
           }
         ]
       },
@@ -1264,10 +1282,10 @@
       "format": "T20",
       "matchType": "Women",
       "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Nov 29, 01:00 GMT",
+      "battingTeamId": 360,
+      "state": "In Progress",
+      "stateTitle": "In Progress",
+      "status": "Brisbane Heat Women opt to bowl",
       "startTime": 1795914000000,
       "endTime": 1795926600000,
       "venue": {
@@ -1275,21 +1293,28 @@
         "city": "Adelaide, South Australia"
       },
       "team1": {
-        "id": 356,
-        "name": "Brisbane Heat Women",
-        "short": "BRHW",
-        "imageId": 824980,
-        "logo": "data/logos/824980.png"
-      },
-      "team2": {
         "id": 360,
         "name": "Perth Scorchers Women",
         "short": "PRSW",
         "imageId": 824984,
         "logo": "data/logos/824984.png"
       },
+      "team2": {
+        "id": 356,
+        "name": "Brisbane Heat Women",
+        "short": "BRHW",
+        "imageId": 824980,
+        "logo": "data/logos/824980.png"
+      },
       "scores": {
-        "team1": [],
+        "team1": [
+          {
+            "id": 1,
+            "runs": 6,
+            "wickets": null,
+            "overs": 1.2
+          }
+        ],
         "team2": []
       },
       "squads": {
