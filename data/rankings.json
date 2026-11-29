@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T09:14:58.059Z",
+  "generatedAt": "2026-11-29T18:07:59.615Z",
   "data": {
     "men": {
       "batting": {
@@ -1136,10 +1136,10 @@
             "rank": 1,
             "id": 9,
             "name": "England",
-            "rating": 269,
+            "rating": 270,
             "trend": "Flat",
-            "matches": 44,
-            "points": 11852,
+            "matches": 45,
+            "points": 12161,
             "logo": "data/logos/776237.png"
           },
           {
@@ -1156,10 +1156,10 @@
             "rank": 3,
             "id": 4,
             "name": "Australia",
-            "rating": 259,
+            "rating": 258,
             "trend": "Flat",
-            "matches": 41,
-            "points": 10622,
+            "matches": 42,
+            "points": 10841,
             "logo": "data/logos/776202.png"
           },
           {
