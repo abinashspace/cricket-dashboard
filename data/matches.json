@@ -1,570 +1,6 @@
 {
-  "generatedAt": "2026-11-29T18:07:59.612Z",
+  "generatedAt": "2026-11-30T00:38:31.671Z",
   "matches": [
-    {
-      "id": 171807,
-      "series": "CSA Four-Day Series Division One 2026-27",
-      "seriesId": 13140,
-      "matchDesc": "13th Match",
-      "format": "TEST",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": 1759,
-      "state": "In Progress",
-      "stateTitle": "In Progress",
-      "status": "Day 4: 1st Session - Boland trail by 245 runs",
-      "startTime": 1795680000000,
-      "endTime": 1795964400000,
-      "venue": {
-        "ground": "Boland Park",
-        "city": "Paarl"
-      },
-      "team1": {
-        "id": 281,
-        "name": "Knights",
-        "short": "KNG",
-        "imageId": 172331,
-        "logo": "data/logos/172331.jpg"
-      },
-      "team2": {
-        "id": 1759,
-        "name": "Boland",
-        "short": "BOL",
-        "imageId": 349610,
-        "logo": "data/logos/349610.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 603,
-            "wickets": 9,
-            "overs": 159.2
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 320,
-            "wickets": 10,
-            "overs": 104.5
-          },
-          {
-            "id": 3,
-            "runs": 38,
-            "wickets": 1,
-            "overs": 12.6
-          }
-        ]
-      },
-      "squads": {
-        "team1": [
-          {
-            "id": 14516,
-            "name": "Glenton Stuurman",
-            "tag": "C",
-            "role": "Bowler"
-          },
-          {
-            "id": 20576,
-            "name": "Kaden Solomons",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 22051,
-            "name": "Gavin Kaplan",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 55748,
-            "name": "Jevano Baron",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1423887,
-            "name": "Lehan Botha",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1451200,
-            "name": "Nathan Jacobs",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 20541,
-            "name": "Ethan John Cunningham",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 20297,
-            "name": "Jhedli van Briesies",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 20283,
-            "name": "Blayde Capell",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 20273,
-            "name": "Yves Kamanzi",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 19058,
-            "name": "Siyabonga Mahima",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 14687,
-            "name": "Imran Manack",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 14588,
-            "name": "Ruan Gerhard Terblanche",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 14308,
-            "name": "Neil Brand",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 13066,
-            "name": "Akhona Mnyaka",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 10194,
-            "name": "Ferisco Adams",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 8531,
-            "name": "Lizaad Williams",
-            "tag": null,
-            "role": "Bowler"
-          }
-        ],
-        "team2": [
-          {
-            "id": 8517,
-            "name": "Gihahn Cloete",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 9530,
-            "name": "Dane Piedt",
-            "tag": "C",
-            "role": "Bowler"
-          },
-          {
-            "id": 9708,
-            "name": "Malusi Siboto",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 13091,
-            "name": "Isaac Dikgale",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 13629,
-            "name": "Junaid Dawood",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 14552,
-            "name": "Jacques Snyman",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 14582,
-            "name": "Jonathan Bird",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 15127,
-            "name": "Tiaan van Vuuren",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 18142,
-            "name": "Lesego Senokwane",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 19238,
-            "name": "Ruan Haasbroek",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 20546,
-            "name": "George Van Heerden",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 24574,
-            "name": "Mbongiseni Mhlanga",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 31923,
-            "name": "Nico van Zyl",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 50997,
-            "name": "Emmanuel Motswiri",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 54644,
-            "name": "Ntando Soni",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1431467,
-            "name": "Cole Abrahams",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1451116,
-            "name": "Seth Fledermaus",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1463694,
-            "name": "Ruben Maree",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1464059,
-            "name": "Ross Boast",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1464298,
-            "name": "Wian Ruthven",
-            "tag": null,
-            "role": "Batter"
-          }
-        ]
-      }
-    },
-    {
-      "id": 171827,
-      "series": "CSA Four-Day Series Division One 2026-27",
-      "seriesId": 13140,
-      "matchDesc": "15th Match",
-      "format": "TEST",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": 90,
-      "state": "In Progress",
-      "stateTitle": "In Progress",
-      "status": "Day 4: 1st Session - Dolphins need 267 runs",
-      "startTime": 1795680000000,
-      "endTime": 1795964400000,
-      "venue": {
-        "ground": "St George's Park",
-        "city": "Gqeberha"
-      },
-      "team1": {
-        "id": 155,
-        "name": "Warriors",
-        "short": "WAR",
-        "imageId": 172222,
-        "logo": "data/logos/172222.jpg"
-      },
-      "team2": {
-        "id": 90,
-        "name": "Dolphins",
-        "short": "DOL",
-        "imageId": 172183,
-        "logo": "data/logos/172183.jpg"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 288,
-            "wickets": 10,
-            "overs": 100.2
-          },
-          {
-            "id": 3,
-            "runs": 150,
-            "wickets": 10,
-            "overs": 62.5
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 145,
-            "wickets": 10,
-            "overs": 59.4
-          },
-          {
-            "id": 4,
-            "runs": 27,
-            "wickets": null,
-            "overs": 10.6
-          }
-        ]
-      },
-      "squads": {
-        "team1": [
-          {
-            "id": 19243,
-            "name": "Tristan Stubbs",
-            "tag": "C",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 15948,
-            "name": "Modiri Litheko",
-            "tag": "WK",
-            "role": "Batter"
-          },
-          {
-            "id": 20432,
-            "name": "Gideon Peters",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 21386,
-            "name": "Jordan Hermann",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 23341,
-            "name": "Matthew Boast",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 24051,
-            "name": "Jason Raubenheimer",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 33183,
-            "name": "Muhammad Manack",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 41704,
-            "name": "JP King",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 53454,
-            "name": "Wesley Bedja",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1423883,
-            "name": "Ethan Frosler",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1431305,
-            "name": "Matthew de Villiers",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1431435,
-            "name": "Christopher King",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1464090,
-            "name": "Jordan Morris",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 13323,
-            "name": "Andile Mokgakane",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 13318,
-            "name": "Jean du Plessis",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 13150,
-            "name": "Kerwin Mungroo",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 13068,
-            "name": "Thomas Kaber",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 11902,
-            "name": "Patrick Kruger",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 11872,
-            "name": "Tladi Bokako",
-            "tag": null,
-            "role": "Bowler"
-          }
-        ],
-        "team2": [
-          {
-            "id": 14187,
-            "name": "Grant Roelofsen",
-            "tag": "C",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 20327,
-            "name": "Hanu Viljoen",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 50549,
-            "name": "Romashan Pillay",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 50972,
-            "name": "Tristan Luus",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 51686,
-            "name": "Sean Gilson",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 53408,
-            "name": "Nqobani Mokoena",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 53419,
-            "name": "Ntando Zuma",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 1450359,
-            "name": "Bandile Mbatha",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1450402,
-            "name": "Semal Pillay",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 18687,
-            "name": "Andile Simelane",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 14586,
-            "name": "Bryce Parsons",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 14430,
-            "name": "Joshua Richards",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 13100,
-            "name": "Ottneil Baartman",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 12191,
-            "name": "Okuhle Cele",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 9587,
-            "name": "Jason Smith",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 8530,
-            "name": "Prenelan Subrayen",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          }
-        ]
-      }
-    },
     {
       "id": 171340,
       "series": "Plunket Shield 2026-27",
@@ -574,9 +10,9 @@
       "matchType": "Domestic",
       "dayNight": false,
       "battingTeamId": 105,
-      "state": "Stumps",
-      "stateTitle": "Stumps",
-      "status": "Day 3: Stumps - Otago need 272 runs",
+      "state": "Lunch",
+      "stateTitle": "Lunch",
+      "status": "Day 4: Lunch Break - Otago need 182 runs",
       "startTime": 1795728600000,
       "endTime": 1796013000000,
       "venue": {
@@ -621,9 +57,9 @@
           },
           {
             "id": 4,
-            "runs": 33,
-            "wickets": null,
-            "overs": 15.6
+            "runs": 123,
+            "wickets": 3,
+            "overs": 48.6
           }
         ]
       },
@@ -787,9 +223,9 @@
       "matchType": "International",
       "dayNight": false,
       "battingTeamId": 13,
-      "state": "Stumps",
-      "stateTitle": "Stumps",
-      "status": "Day 3: Stumps - New Zealand lead by 243 runs",
+      "state": "Lunch",
+      "stateTitle": "Lunch",
+      "status": "Day 4: Lunch Break - New Zealand lead by 367 runs",
       "startTime": 1795730400000,
       "endTime": 1796101200000,
       "venue": {
@@ -820,9 +256,9 @@
           },
           {
             "id": 3,
-            "runs": 133,
-            "wickets": 3,
-            "overs": 45.6
+            "runs": 257,
+            "wickets": 4,
+            "overs": 71.3
           }
         ],
         "team2": [
@@ -1017,275 +453,6 @@
             "name": "Gurnoor Brar",
             "tag": null,
             "role": "Bowler"
-          }
-        ]
-      }
-    },
-    {
-      "id": 171341,
-      "series": "Plunket Shield 2026-27",
-      "seriesId": 13097,
-      "matchDesc": "6th Match",
-      "format": "TEST",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": 186,
-      "state": "Stumps",
-      "stateTitle": "Stumps",
-      "status": "Day 2: Stumps - Auckland lead by 11 runs",
-      "startTime": 1795815000000,
-      "endTime": 1796099400000,
-      "venue": {
-        "ground": "Eden Park Outer Oval",
-        "city": "Auckland"
-      },
-      "team1": {
-        "id": 312,
-        "name": "Canterbury",
-        "short": "CNTBRY",
-        "imageId": 172362,
-        "logo": "data/logos/172362.jpg"
-      },
-      "team2": {
-        "id": 186,
-        "name": "Auckland",
-        "short": "AKL",
-        "imageId": 172246,
-        "logo": "data/logos/172246.jpg"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 289,
-            "wickets": 10,
-            "overs": 75.5
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 127,
-            "wickets": 10,
-            "overs": 50.1
-          },
-          {
-            "id": 3,
-            "runs": 173,
-            "wickets": 6,
-            "overs": 61.6
-          }
-        ]
-      },
-      "squads": null
-    },
-    {
-      "id": 172430,
-      "series": "CSA Provincial One-Day Challenge Division Two 2026-27",
-      "seriesId": 13160,
-      "matchDesc": "9th Match",
-      "format": "ODI",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Toss",
-      "stateTitle": "Toss",
-      "status": "Northern Cape opt to bowl",
-      "startTime": 1795939200000,
-      "endTime": 1795968000000,
-      "venue": {
-        "ground": "Willowmoore Park",
-        "city": "Benoni"
-      },
-      "team1": {
-        "id": 933,
-        "name": "Eastern Storm",
-        "short": "ESTORM",
-        "imageId": 248407,
-        "logo": "data/logos/248407.jpg"
-      },
-      "team2": {
-        "id": 923,
-        "name": "Northern Cape",
-        "short": "NCAPE",
-        "imageId": 248438,
-        "logo": "data/logos/248438.jpg"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": {
-        "team1": [
-          {
-            "id": 20591,
-            "name": "Jurie Snyman",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 24066,
-            "name": "Ronan Herrmann",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 20528,
-            "name": "Christopher Britz",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 14768,
-            "name": "Kabelo Sekhukhune",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 53401,
-            "name": "Dewan Marais",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 1479680,
-            "name": "Sabelo Mabanga",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1463617,
-            "name": "Aryan Gopalan",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 15917,
-            "name": "Merrick Brett",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 24351,
-            "name": "Amaan Khan",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 11340,
-            "name": "Chad Classen",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 20623,
-            "name": "Tumelo Simelane",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 50580,
-            "name": "Martin Khumalo",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 31925,
-            "name": "Juan Lubbe",
-            "tag": null,
-            "role": "Batter"
-          }
-        ],
-        "team2": [
-          {
-            "id": 20571,
-            "name": "Gerhardus Maree",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 14589,
-            "name": "Nonelela Yikha",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 20448,
-            "name": "Kyle Joshua Jacobs",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 10798,
-            "name": "Tshepo Ntuli",
-            "tag": "C",
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1464112,
-            "name": "Blake Simpson",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 9709,
-            "name": "Romano Terblanche",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1479703,
-            "name": "Hernus Marais",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1479711,
-            "name": "Christopher Ford",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 20317,
-            "name": "Johannes van Dyk",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 15921,
-            "name": "Odirile Modimokoane",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 20536,
-            "name": "Tahir Isaacs",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 53415,
-            "name": "Steve Stolk",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1463927,
-            "name": "Liam Doherty",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1463916,
-            "name": "Ruan Van Rooyen",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1463476,
-            "name": "Tristan van Rensburg",
-            "tag": null,
-            "role": "Batter"
           }
         ]
       }
@@ -5927,6 +5094,231 @@
       }
     },
     {
+      "id": 172430,
+      "series": "CSA Provincial One-Day Challenge Division Two 2026-27",
+      "seriesId": 13160,
+      "matchDesc": "9th Match",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": 923,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Northern Cape won by 7 wkts",
+      "startTime": 1795939200000,
+      "endTime": 1795968000000,
+      "venue": {
+        "ground": "Willowmoore Park",
+        "city": "Benoni"
+      },
+      "team1": {
+        "id": 933,
+        "name": "Eastern Storm",
+        "short": "ESTORM",
+        "imageId": 248407,
+        "logo": "data/logos/248407.jpg"
+      },
+      "team2": {
+        "id": 923,
+        "name": "Northern Cape",
+        "short": "NCAPE",
+        "imageId": 248438,
+        "logo": "data/logos/248438.jpg"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 213,
+            "wickets": 9,
+            "overs": 49.6
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 216,
+            "wickets": 3,
+            "overs": 45.3
+          }
+        ]
+      },
+      "squads": {
+        "team1": [
+          {
+            "id": 20591,
+            "name": "Jurie Snyman",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 24066,
+            "name": "Ronan Herrmann",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 20528,
+            "name": "Christopher Britz",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 14768,
+            "name": "Kabelo Sekhukhune",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 53401,
+            "name": "Dewan Marais",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1479680,
+            "name": "Sabelo Mabanga",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1463617,
+            "name": "Aryan Gopalan",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 15917,
+            "name": "Merrick Brett",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 24351,
+            "name": "Amaan Khan",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 11340,
+            "name": "Chad Classen",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 20623,
+            "name": "Tumelo Simelane",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 50580,
+            "name": "Martin Khumalo",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 31925,
+            "name": "Juan Lubbe",
+            "tag": null,
+            "role": "Batter"
+          }
+        ],
+        "team2": [
+          {
+            "id": 20571,
+            "name": "Gerhardus Maree",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 14589,
+            "name": "Nonelela Yikha",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 20448,
+            "name": "Kyle Joshua Jacobs",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 10798,
+            "name": "Tshepo Ntuli",
+            "tag": "C",
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1464112,
+            "name": "Blake Simpson",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 9709,
+            "name": "Romano Terblanche",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1479703,
+            "name": "Hernus Marais",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1479711,
+            "name": "Christopher Ford",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 20317,
+            "name": "Johannes van Dyk",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 15921,
+            "name": "Odirile Modimokoane",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 20536,
+            "name": "Tahir Isaacs",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 53415,
+            "name": "Steve Stolk",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1463927,
+            "name": "Liam Doherty",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1463916,
+            "name": "Ruan Van Rooyen",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1463476,
+            "name": "Tristan van Rensburg",
+            "tag": null,
+            "role": "Batter"
+          }
+        ]
+      }
+    },
+    {
       "id": 162977,
       "series": "WBBL 2026",
       "seriesId": 12677,
@@ -6425,265 +5817,68 @@
       }
     },
     {
-      "id": 178583,
-      "series": "Indian Softball Cricket League 2026",
-      "seriesId": 13593,
-      "matchDesc": "13th Match, Group B",
-      "format": "T20",
+      "id": 171341,
+      "series": "Plunket Shield 2026-27",
+      "seriesId": 13097,
+      "matchDesc": "6th Match",
+      "format": "TEST",
       "matchType": "Domestic",
       "dayNight": false,
-      "battingTeamId": 3703,
+      "battingTeamId": 312,
       "state": "Complete",
-      "stateTitle": "BHR Won",
-      "status": "Bihar Rising won by 9 wkts",
-      "startTime": 1795879800000,
-      "endTime": 1795892400000,
+      "stateTitle": "Complete",
+      "status": "Canterbury won by 8 wkts",
+      "startTime": 1795815000000,
+      "endTime": 1796099400000,
       "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru"
+        "ground": "Eden Park Outer Oval",
+        "city": "Auckland"
       },
       "team1": {
-        "id": 3733,
-        "name": "Andaman Admirals",
-        "short": "AMA",
-        "imageId": 1132989,
-        "logo": "data/logos/1132989.png"
+        "id": 312,
+        "name": "Canterbury",
+        "short": "CNTBRY",
+        "imageId": 172362,
+        "logo": "data/logos/172362.jpg"
       },
       "team2": {
-        "id": 3703,
-        "name": "Bihar Rising",
-        "short": "BHR",
-        "imageId": 1132993,
-        "logo": "data/logos/1132993.png"
+        "id": 186,
+        "name": "Auckland",
+        "short": "AKL",
+        "imageId": 172246,
+        "logo": "data/logos/172246.jpg"
       },
       "scores": {
         "team1": [
           {
             "id": 1,
-            "runs": 56,
-            "wickets": 8,
-            "overs": 8.6
+            "runs": 289,
+            "wickets": 10,
+            "overs": 75.5
+          },
+          {
+            "id": 4,
+            "runs": 54,
+            "wickets": 2,
+            "overs": 14.6
           }
         ],
         "team2": [
           {
             "id": 2,
-            "runs": 60,
-            "wickets": 1,
-            "overs": 3.4
+            "runs": 127,
+            "wickets": 10,
+            "overs": 50.1
+          },
+          {
+            "id": 3,
+            "runs": 215,
+            "wickets": 10,
+            "overs": 85.3
           }
         ]
       },
-      "squads": {
-        "team1": [
-          {
-            "id": 1484820,
-            "name": "Mohammed Naushad",
-            "tag": "C",
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 1484900,
-            "name": "Rinsu",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 1484793,
-            "name": "Shahiyamal Hussain",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1484913,
-            "name": "S Deva Raju",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1484883,
-            "name": "JV Rao",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1485530,
-            "name": "MD Salman",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1485484,
-            "name": "S BalaKrishna",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1485473,
-            "name": "N Bala Krishna Jagdish",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1484927,
-            "name": "Venkat Satish",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1484907,
-            "name": "Jayaram",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1485572,
-            "name": "Sai Dhanush",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 1485562,
-            "name": "Jai Prakash Narayan",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1484923,
-            "name": "Sharif Ahmed",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1484903,
-            "name": "P Thanush",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1484873,
-            "name": "Sundara Pandi",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1484850,
-            "name": "Sagar Das",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 1484830,
-            "name": "Y Srinivasu",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1484810,
-            "name": "M Prem Kumar",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1484773,
-            "name": "Jagdish",
-            "tag": null,
-            "role": "Bowler"
-          }
-        ],
-        "team2": [
-          {
-            "id": 1482990,
-            "name": "Saurabh Kumar",
-            "tag": "C",
-            "role": "Batter"
-          },
-          {
-            "id": 1483003,
-            "name": "Aman Kumar",
-            "tag": "WK",
-            "role": "Batter"
-          },
-          {
-            "id": 1482973,
-            "name": "Vibhakar Bittu Maxii",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1483017,
-            "name": "Vivek Kumar",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1485341,
-            "name": "Mohit kumar",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 1482993,
-            "name": "Md Sayeedur Rahman",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1483007,
-            "name": "Rehan Akhtar Golden",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1482983,
-            "name": "Rohit Kumar",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1483047,
-            "name": "Raushan Kumar",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1483033,
-            "name": "Golu Kumar Vivek Rai",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1483030,
-            "name": "Aakash Kumar",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1483043,
-            "name": "Smit Tiwari",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1483050,
-            "name": "Suraj kumar",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1483023,
-            "name": "Md Alsamad",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1482991,
-            "name": "Abhishek Anand",
-            "tag": null,
-            "role": "Batter"
-          }
-        ]
-      }
+      "squads": null
     },
     {
       "id": 171331,
@@ -6894,6 +6089,291 @@
             "name": "Angus Schaw",
             "tag": null,
             "role": "Bowler"
+          }
+        ]
+      }
+    },
+    {
+      "id": 171807,
+      "series": "CSA Four-Day Series Division One 2026-27",
+      "seriesId": 13140,
+      "matchDesc": "13th Match",
+      "format": "TEST",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": 281,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Knights won by an innings and 126 runs",
+      "startTime": 1795680000000,
+      "endTime": 1795964400000,
+      "venue": {
+        "ground": "Boland Park",
+        "city": "Paarl"
+      },
+      "team1": {
+        "id": 281,
+        "name": "Knights",
+        "short": "KNG",
+        "imageId": 172331,
+        "logo": "data/logos/172331.jpg"
+      },
+      "team2": {
+        "id": 1759,
+        "name": "Boland",
+        "short": "BOL",
+        "imageId": 349610,
+        "logo": "data/logos/349610.png"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 603,
+            "wickets": 9,
+            "overs": 159.2
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 320,
+            "wickets": 10,
+            "overs": 104.5
+          },
+          {
+            "id": 3,
+            "runs": 157,
+            "wickets": 10,
+            "overs": 66.6
+          }
+        ]
+      },
+      "squads": {
+        "team1": [
+          {
+            "id": 14516,
+            "name": "Glenton Stuurman",
+            "tag": "C",
+            "role": "Bowler"
+          },
+          {
+            "id": 20576,
+            "name": "Kaden Solomons",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 22051,
+            "name": "Gavin Kaplan",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 55748,
+            "name": "Jevano Baron",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1423887,
+            "name": "Lehan Botha",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1451200,
+            "name": "Nathan Jacobs",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 20541,
+            "name": "Ethan John Cunningham",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 20297,
+            "name": "Jhedli van Briesies",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 20283,
+            "name": "Blayde Capell",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 20273,
+            "name": "Yves Kamanzi",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 19058,
+            "name": "Siyabonga Mahima",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 14687,
+            "name": "Imran Manack",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 14588,
+            "name": "Ruan Gerhard Terblanche",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 14308,
+            "name": "Neil Brand",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 13066,
+            "name": "Akhona Mnyaka",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 10194,
+            "name": "Ferisco Adams",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 8531,
+            "name": "Lizaad Williams",
+            "tag": null,
+            "role": "Bowler"
+          }
+        ],
+        "team2": [
+          {
+            "id": 8517,
+            "name": "Gihahn Cloete",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 9530,
+            "name": "Dane Piedt",
+            "tag": "C",
+            "role": "Bowler"
+          },
+          {
+            "id": 9708,
+            "name": "Malusi Siboto",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 13091,
+            "name": "Isaac Dikgale",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 13629,
+            "name": "Junaid Dawood",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 14552,
+            "name": "Jacques Snyman",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 14582,
+            "name": "Jonathan Bird",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 15127,
+            "name": "Tiaan van Vuuren",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 18142,
+            "name": "Lesego Senokwane",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 19238,
+            "name": "Ruan Haasbroek",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 20546,
+            "name": "George Van Heerden",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 24574,
+            "name": "Mbongiseni Mhlanga",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 31923,
+            "name": "Nico van Zyl",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 50997,
+            "name": "Emmanuel Motswiri",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 54644,
+            "name": "Ntando Soni",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1431467,
+            "name": "Cole Abrahams",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1451116,
+            "name": "Seth Fledermaus",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1463694,
+            "name": "Ruben Maree",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1464059,
+            "name": "Ross Boast",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1464298,
+            "name": "Wian Ruthven",
+            "tag": null,
+            "role": "Batter"
           }
         ]
       }
@@ -7173,6 +6653,285 @@
             "name": "Jorich Van Schalkwyk",
             "tag": null,
             "role": "Batter"
+          }
+        ]
+      }
+    },
+    {
+      "id": 171827,
+      "series": "CSA Four-Day Series Division One 2026-27",
+      "seriesId": 13140,
+      "matchDesc": "15th Match",
+      "format": "TEST",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": 90,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Dolphins won by 2 wkt",
+      "startTime": 1795680000000,
+      "endTime": 1795964400000,
+      "venue": {
+        "ground": "St George's Park",
+        "city": "Gqeberha"
+      },
+      "team1": {
+        "id": 155,
+        "name": "Warriors",
+        "short": "WAR",
+        "imageId": 172222,
+        "logo": "data/logos/172222.jpg"
+      },
+      "team2": {
+        "id": 90,
+        "name": "Dolphins",
+        "short": "DOL",
+        "imageId": 172183,
+        "logo": "data/logos/172183.jpg"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 288,
+            "wickets": 10,
+            "overs": 100.2
+          },
+          {
+            "id": 3,
+            "runs": 150,
+            "wickets": 10,
+            "overs": 62.5
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 209,
+            "wickets": 10,
+            "overs": 80.6
+          },
+          {
+            "id": 4,
+            "runs": 230,
+            "wickets": 8,
+            "overs": 78.1
+          }
+        ]
+      },
+      "squads": {
+        "team1": [
+          {
+            "id": 19243,
+            "name": "Tristan Stubbs",
+            "tag": "C",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 15948,
+            "name": "Modiri Litheko",
+            "tag": "WK",
+            "role": "Batter"
+          },
+          {
+            "id": 20432,
+            "name": "Gideon Peters",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 21386,
+            "name": "Jordan Hermann",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 23341,
+            "name": "Matthew Boast",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 24051,
+            "name": "Jason Raubenheimer",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 33183,
+            "name": "Muhammad Manack",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 41704,
+            "name": "JP King",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 53454,
+            "name": "Wesley Bedja",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1423883,
+            "name": "Ethan Frosler",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1431305,
+            "name": "Matthew de Villiers",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1431435,
+            "name": "Christopher King",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1464090,
+            "name": "Jordan Morris",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 13323,
+            "name": "Andile Mokgakane",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 13318,
+            "name": "Jean du Plessis",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 13150,
+            "name": "Kerwin Mungroo",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 13068,
+            "name": "Thomas Kaber",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 11902,
+            "name": "Patrick Kruger",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 11872,
+            "name": "Tladi Bokako",
+            "tag": null,
+            "role": "Bowler"
+          }
+        ],
+        "team2": [
+          {
+            "id": 14187,
+            "name": "Grant Roelofsen",
+            "tag": "C",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 20327,
+            "name": "Hanu Viljoen",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 50549,
+            "name": "Romashan Pillay",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 50972,
+            "name": "Tristan Luus",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 51686,
+            "name": "Sean Gilson",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 53408,
+            "name": "Nqobani Mokoena",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 53419,
+            "name": "Ntando Zuma",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 1450359,
+            "name": "Bandile Mbatha",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1450402,
+            "name": "Semal Pillay",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 18687,
+            "name": "Andile Simelane",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 14586,
+            "name": "Bryce Parsons",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 14430,
+            "name": "Joshua Richards",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 13100,
+            "name": "Ottneil Baartman",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 12191,
+            "name": "Okuhle Cele",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 9587,
+            "name": "Jason Smith",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 8530,
+            "name": "Prenelan Subrayen",
+            "tag": null,
+            "role": "Bowling Allrounder"
           }
         ]
       }
