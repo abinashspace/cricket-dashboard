@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:13:25.262Z",
+  "generatedAt": "2026-12-01T12:03:03.178Z",
   "data": {
     "men": {
       "batting": {
@@ -1056,8 +1056,8 @@
             "name": "New Zealand",
             "rating": 106,
             "trend": "Flat",
-            "matches": 22,
-            "points": 2336,
+            "matches": 25,
+            "points": 2651,
             "logo": "data/logos/776333.png"
           },
           {
@@ -1066,8 +1066,8 @@
             "name": "India",
             "rating": 105,
             "trend": "Flat",
-            "matches": 29,
-            "points": 3042,
+            "matches": 32,
+            "points": 3360,
             "logo": "data/logos/776162.png"
           },
           {
@@ -1402,23 +1402,23 @@
           },
           {
             "rank": 7,
-            "id": 9149,
-            "name": "Chamari Athapaththu",
-            "rating": 685,
-            "trend": "Flat",
-            "country": "Sri Lanka",
-            "points": 685,
-            "photo": "data/photos/765864.jpg"
-          },
-          {
-            "rank": 8,
             "id": 11855,
             "name": "Melie Kerr",
             "rating": 682,
-            "trend": "Flat",
+            "trend": "Up",
             "country": "New Zealand",
             "points": 682,
             "photo": "data/photos/1005820.jpg"
+          },
+          {
+            "rank": 8,
+            "id": 9149,
+            "name": "Chamari Athapaththu",
+            "rating": 678,
+            "trend": "Down",
+            "country": "Sri Lanka",
+            "points": 678,
+            "photo": "data/photos/765864.jpg"
           },
           {
             "rank": 9,
@@ -1618,33 +1618,33 @@
           },
           {
             "rank": 8,
+            "id": 13665,
+            "name": "Kavisha Dilhari",
+            "rating": 686,
+            "trend": "Up",
+            "country": "Sri Lanka",
+            "points": 686,
+            "photo": "data/photos/765867.jpg"
+          },
+          {
+            "rank": 9,
             "id": 15470,
             "name": "Nonkululeko Mlaba",
             "rating": 683,
-            "trend": "Flat",
+            "trend": "Down",
             "country": "South Africa",
             "points": 683,
             "photo": "data/photos/1005427.jpg"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": 12015,
             "name": "Georgia Wareham",
             "rating": 683,
-            "trend": "Flat",
+            "trend": "Down",
             "country": "Australia",
             "points": 683,
             "photo": "data/photos/1005199.jpg"
-          },
-          {
-            "rank": 11,
-            "id": 9476,
-            "name": "Kim Garth",
-            "rating": 669,
-            "trend": "Down",
-            "country": "Australia",
-            "points": 669,
-            "photo": "data/photos/1005201.jpg"
           }
         ]
       },
@@ -1777,7 +1777,7 @@
             "id": 12292,
             "name": "Kathryn Bryce",
             "rating": 390,
-            "trend": "Up",
+            "trend": "Flat",
             "country": "Scotland",
             "points": 390,
             "photo": "data/photos/1005453.jpg"
@@ -1787,7 +1787,7 @@
             "id": 11098,
             "name": "Deepti Sharma",
             "rating": 382,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "India",
             "points": 382,
             "photo": "data/photos/1005075.jpg"
@@ -1806,20 +1806,20 @@
             "rank": 6,
             "id": 9149,
             "name": "Chamari Athapaththu",
-            "rating": 358,
-            "trend": "Down",
+            "rating": 351,
+            "trend": "Flat",
             "country": "Sri Lanka",
-            "points": 358,
+            "points": 351,
             "photo": "data/photos/765864.jpg"
           },
           {
             "rank": 7,
             "id": 13742,
             "name": "Orla Prendergast",
-            "rating": 327,
-            "trend": "Down",
+            "rating": 320,
+            "trend": "Flat",
             "country": "Ireland",
-            "points": 327,
+            "points": 320,
             "photo": "data/photos/1005858.jpg"
           },
           {
@@ -1847,7 +1847,7 @@
             "id": 9182,
             "name": "Marizanne Kapp",
             "rating": 260,
-            "trend": "Up",
+            "trend": "Flat",
             "country": "South Africa",
             "points": 260,
             "photo": "data/photos/1005425.jpg"
