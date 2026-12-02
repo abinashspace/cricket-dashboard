@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:03:03.178Z",
+  "generatedAt": "2026-12-02T11:09:38.340Z",
   "data": {
     "men": {
       "batting": {
@@ -39,7 +39,7 @@
             "id": 8502,
             "name": "Ben Duckett",
             "rating": 754,
-            "trend": "Up",
+            "trend": "Flat",
             "country": "England",
             "points": 754,
             "photo": "data/photos/848549.jpg"
@@ -49,7 +49,7 @@
             "id": 12173,
             "name": "Ibrahim Zadran",
             "rating": 752,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "Afghanistan",
             "points": 752,
             "photo": "data/photos/845418.jpg"
@@ -59,7 +59,7 @@
             "id": 576,
             "name": "Rohit Sharma",
             "rating": 732,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "India",
             "points": 732,
             "photo": "data/photos/616514.jpg"
@@ -69,7 +69,7 @@
             "id": 10384,
             "name": "Shai Hope",
             "rating": 710,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "West Indies",
             "points": 710,
             "photo": "data/photos/845520.jpg"
@@ -89,7 +89,7 @@
             "id": 9494,
             "name": "Kusal Mendis",
             "rating": 649,
-            "trend": "Up",
+            "trend": "Flat",
             "country": "Sri Lanka",
             "points": 649,
             "photo": "data/photos/847148.jpg"
@@ -99,7 +99,7 @@
             "id": 8019,
             "name": "Joe Root",
             "rating": 645,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "England",
             "points": 645,
             "photo": "data/photos/717792.jpg"
@@ -130,18 +130,18 @@
             "rank": 3,
             "id": 8583,
             "name": "Temba Bavuma",
-            "rating": 807,
-            "trend": "Up",
+            "rating": 799,
+            "trend": "Flat",
             "country": "South Africa",
-            "points": 807,
+            "points": 799,
             "photo": "data/photos/619857.jpg"
           },
           {
-            "rank": 4,
+            "rank": 3,
             "id": 8497,
             "name": "Travis Head",
             "rating": 799,
-            "trend": "Down",
+            "trend": "Up",
             "country": "Australia",
             "points": 799,
             "photo": "data/photos/845768.jpg"
@@ -160,48 +160,48 @@
             "rank": 6,
             "id": 10744,
             "name": "Rishabh Pant",
-            "rating": 744,
-            "trend": "Up",
+            "rating": 735,
+            "trend": "Flat",
             "country": "India",
-            "points": 744,
+            "points": 735,
             "photo": "data/photos/616524.jpg"
           },
           {
             "rank": 7,
-            "id": 11808,
-            "name": "Shubman Gill",
-            "rating": 728,
-            "trend": "Up",
-            "country": "India",
-            "points": 728,
-            "photo": "data/photos/616515.jpg"
-          },
-          {
-            "rank": 8,
             "id": 11177,
             "name": "Rachin Ravindra",
-            "rating": 716,
-            "trend": "Down",
+            "rating": 729,
+            "trend": "Up",
             "country": "New Zealand",
-            "points": 716,
+            "points": 729,
             "photo": "data/photos/845519.jpg"
           },
           {
-            "rank": 9,
-            "id": 13940,
-            "name": "Yashasvi Jaiswal",
-            "rating": 713,
+            "rank": 8,
+            "id": 10713,
+            "name": "Daryl Mitchell",
+            "rating": 720,
             "trend": "Up",
+            "country": "New Zealand",
+            "points": 720,
+            "photo": "data/photos/845511.jpg"
+          },
+          {
+            "rank": 9,
+            "id": 11808,
+            "name": "Shubman Gill",
+            "rating": 716,
+            "trend": "Down",
             "country": "India",
-            "points": 713,
-            "photo": "data/photos/591942.jpg"
+            "points": 716,
+            "photo": "data/photos/616515.jpg"
           },
           {
             "rank": 10,
             "id": 8571,
             "name": "Rahmat Shah",
             "rating": 712,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "Afghanistan",
             "points": 712,
             "photo": "data/photos/616543.jpg"
@@ -242,10 +242,10 @@
             "rank": 4,
             "id": 12201,
             "name": "Harry Brook",
-            "rating": 807,
+            "rating": 791,
             "trend": "Flat",
             "country": "England",
-            "points": 807,
+            "points": 791,
             "photo": "data/photos/848570.jpg"
           },
           {
@@ -260,53 +260,53 @@
           },
           {
             "rank": 6,
-            "id": 10479,
-            "name": "Philip Salt",
-            "rating": 781,
-            "trend": "Up",
-            "country": "England",
-            "points": 781,
-            "photo": "data/photos/848522.jpg"
-          },
-          {
-            "rank": 7,
             "id": 9428,
             "name": "Shreyas Iyer",
             "rating": 777,
-            "trend": "Flat",
+            "trend": "Up",
             "country": "India",
             "points": 777,
             "photo": "data/photos/616518.jpg"
           },
           {
-            "rank": 8,
-            "id": 2258,
-            "name": "Jos Buttler",
-            "rating": 773,
-            "trend": "Down",
-            "country": "England",
-            "points": 773,
-            "photo": "data/photos/848523.jpg"
+            "rank": 7,
+            "id": 6250,
+            "name": "Mitchell Marsh",
+            "rating": 760,
+            "trend": "Up",
+            "country": "Australia",
+            "points": 760,
+            "photo": "data/photos/845760.jpg"
           },
           {
-            "rank": 9,
+            "rank": 8,
             "id": 10384,
             "name": "Shai Hope",
             "rating": 759,
-            "trend": "Flat",
+            "trend": "Up",
             "country": "West Indies",
             "points": 759,
             "photo": "data/photos/845520.jpg"
           },
           {
+            "rank": 9,
+            "id": 2258,
+            "name": "Jos Buttler",
+            "rating": 758,
+            "trend": "Down",
+            "country": "England",
+            "points": 758,
+            "photo": "data/photos/848523.jpg"
+          },
+          {
             "rank": 10,
-            "id": 13682,
-            "name": "Pathum Nissanka",
-            "rating": 720,
-            "trend": "Flat",
-            "country": "Sri Lanka",
-            "points": 720,
-            "photo": "data/photos/847160.jpg"
+            "id": 10479,
+            "name": "Philip Salt",
+            "rating": 755,
+            "trend": "Down",
+            "country": "England",
+            "points": 755,
+            "photo": "data/photos/848522.jpg"
           }
         ]
       },
@@ -326,10 +326,10 @@
             "rank": 2,
             "id": 9720,
             "name": "Keshav Maharaj",
-            "rating": 660,
+            "rating": 664,
             "trend": "Flat",
             "country": "South Africa",
-            "points": 660,
+            "points": 664,
             "photo": "data/photos/846109.jpg"
           },
           {
@@ -374,16 +374,6 @@
           },
           {
             "rank": 7,
-            "id": 11081,
-            "name": "Mehidy Hasan Miraz",
-            "rating": 597,
-            "trend": "Up",
-            "country": "Bangladesh",
-            "points": 597,
-            "photo": "data/photos/616461.jpg"
-          },
-          {
-            "rank": 8,
             "id": 18504,
             "name": "Maheesh Theekshana",
             "rating": 595,
@@ -394,16 +384,6 @@
           },
           {
             "rank": 8,
-            "id": 8548,
-            "name": "Taskin Ahmed",
-            "rating": 595,
-            "trend": "Up",
-            "country": "Bangladesh",
-            "points": 595,
-            "photo": "data/photos/616466.jpg"
-          },
-          {
-            "rank": 10,
             "id": 10769,
             "name": "Bernard Scholtz",
             "rating": 593,
@@ -411,6 +391,26 @@
             "country": "Namibia",
             "points": 593,
             "photo": "data/photos/844994.jpg"
+          },
+          {
+            "rank": 9,
+            "id": 15817,
+            "name": "Jayden Seales",
+            "rating": 591,
+            "trend": "Up",
+            "country": "West Indies",
+            "points": 591,
+            "photo": "data/photos/845502.jpg"
+          },
+          {
+            "rank": 9,
+            "id": 11540,
+            "name": "Jofra Archer",
+            "rating": 591,
+            "trend": "Up",
+            "country": "England",
+            "points": 591,
+            "photo": "data/photos/848536.jpg"
           }
         ],
         "test": [
@@ -426,53 +426,53 @@
           },
           {
             "rank": 2,
-            "id": 9311,
-            "name": "Jasprit Bumrah",
-            "rating": 856,
+            "id": 14565,
+            "name": "Marco Jansen",
+            "rating": 859,
             "trend": "Up",
-            "country": "India",
-            "points": 856,
-            "photo": "data/photos/846037.jpg"
+            "country": "South Africa",
+            "points": 859,
+            "photo": "data/photos/846113.jpg"
           },
           {
-            "rank": 2,
+            "rank": 3,
             "id": 9531,
             "name": "Ollie Robinson",
             "rating": 856,
-            "trend": "Up",
+            "trend": "Down",
             "country": "England",
             "points": 856,
             "photo": "data/photos/240049.jpg"
           },
           {
             "rank": 4,
-            "id": 14565,
-            "name": "Marco Jansen",
-            "rating": 853,
+            "id": 9311,
+            "name": "Jasprit Bumrah",
+            "rating": 845,
             "trend": "Down",
-            "country": "South Africa",
-            "points": 853,
-            "photo": "data/photos/846113.jpg"
+            "country": "India",
+            "points": 845,
+            "photo": "data/photos/846037.jpg"
           },
           {
             "rank": 5,
-            "id": 9067,
-            "name": "Matt Henry",
-            "rating": 846,
-            "trend": "Down",
-            "country": "New Zealand",
-            "points": 846,
-            "photo": "data/photos/845495.jpg"
+            "id": 9585,
+            "name": "Kagiso Rabada",
+            "rating": 843,
+            "trend": "Up",
+            "country": "South Africa",
+            "points": 843,
+            "photo": "data/photos/846108.jpg"
           },
           {
             "rank": 6,
-            "id": 9585,
-            "name": "Kagiso Rabada",
-            "rating": 838,
-            "trend": "Up",
-            "country": "South Africa",
-            "points": 838,
-            "photo": "data/photos/846108.jpg"
+            "id": 9067,
+            "name": "Matt Henry",
+            "rating": 832,
+            "trend": "Down",
+            "country": "New Zealand",
+            "points": 832,
+            "photo": "data/photos/845495.jpg"
           },
           {
             "rank": 7,
@@ -489,7 +489,7 @@
             "id": 8631,
             "name": "Scott Boland",
             "rating": 821,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "Australia",
             "points": 821,
             "photo": "data/photos/332914.jpg"
@@ -518,6 +518,16 @@
         "t20": [
           {
             "rank": 1,
+            "id": 1742,
+            "name": "Adil Rashid",
+            "rating": 731,
+            "trend": "Up",
+            "country": "England",
+            "points": 731,
+            "photo": "data/photos/848537.jpg"
+          },
+          {
+            "rank": 1,
             "id": 10738,
             "name": "Rashid Khan",
             "rating": 731,
@@ -525,16 +535,6 @@
             "country": "Afghanistan",
             "points": 731,
             "photo": "data/photos/845423.jpg"
-          },
-          {
-            "rank": 2,
-            "id": 1742,
-            "name": "Adil Rashid",
-            "rating": 705,
-            "trend": "Up",
-            "country": "England",
-            "points": 705,
-            "photo": "data/photos/848537.jpg"
           },
           {
             "rank": 3,
@@ -551,7 +551,7 @@
             "id": 8642,
             "name": "Adam Zampa",
             "rating": 683,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "Australia",
             "points": 683,
             "photo": "data/photos/845772.jpg"
@@ -568,43 +568,43 @@
           },
           {
             "rank": 6,
-            "id": 15480,
-            "name": "Nathan Ellis",
-            "rating": 662,
-            "trend": "Flat",
-            "country": "Australia",
-            "points": 662,
-            "photo": "data/photos/845764.jpg"
+            "id": 8512,
+            "name": "Jamie Overton",
+            "rating": 675,
+            "trend": "Up",
+            "country": "England",
+            "points": 675,
+            "photo": "data/photos/848546.jpg"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": 8543,
             "name": "Nasum Ahmed ",
             "rating": 661,
-            "trend": "Up",
+            "trend": "Down",
             "country": "Bangladesh",
             "points": 661,
             "photo": "data/photos/616467.jpg"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": 11871,
             "name": "Mahedi Hasan",
             "rating": 654,
-            "trend": "Up",
+            "trend": "Down",
             "country": "Bangladesh",
             "points": 654,
             "photo": "data/photos/351902.jpg"
           },
           {
             "rank": 10,
-            "id": 8512,
-            "name": "Jamie Overton",
-            "rating": 647,
+            "id": 15480,
+            "name": "Nathan Ellis",
+            "rating": 648,
             "trend": "Down",
-            "country": "England",
-            "points": 647,
-            "photo": "data/photos/848546.jpg"
+            "country": "Australia",
+            "points": 648,
+            "photo": "data/photos/845764.jpg"
           },
           {
             "rank": 11,
@@ -642,23 +642,23 @@
           },
           {
             "rank": 3,
-            "id": 3007,
-            "name": "Mohammad Nabi",
-            "rating": 251,
-            "trend": "Flat",
-            "country": "Afghanistan",
-            "points": 251,
-            "photo": "data/photos/845422.jpg"
+            "id": 11081,
+            "name": "Mehidy Hasan Miraz",
+            "rating": 253,
+            "trend": "Up",
+            "country": "Bangladesh",
+            "points": 253,
+            "photo": "data/photos/616461.jpg"
           },
           {
             "rank": 4,
-            "id": 11081,
-            "name": "Mehidy Hasan Miraz",
-            "rating": 250,
-            "trend": "Flat",
-            "country": "Bangladesh",
-            "points": 250,
-            "photo": "data/photos/616461.jpg"
+            "id": 3007,
+            "name": "Mohammad Nabi",
+            "rating": 251,
+            "trend": "Down",
+            "country": "Afghanistan",
+            "points": 251,
+            "photo": "data/photos/845422.jpg"
           },
           {
             "rank": 5,
@@ -726,50 +726,50 @@
             "rank": 1,
             "id": 14565,
             "name": "Marco Jansen",
-            "rating": 440,
+            "rating": 464,
             "trend": "Flat",
             "country": "South Africa",
-            "points": 440,
+            "points": 464,
             "photo": "data/photos/846113.jpg"
           },
           {
             "rank": 2,
-            "id": 587,
-            "name": "Ravindra Jadeja",
-            "rating": 414,
-            "trend": "Flat",
-            "country": "India",
-            "points": 414,
-            "photo": "data/photos/616520.jpg"
+            "id": 11200,
+            "name": "Wiaan Mulder",
+            "rating": 409,
+            "trend": "Up",
+            "country": "South Africa",
+            "points": 409,
+            "photo": "data/photos/619863.jpg"
           },
           {
             "rank": 3,
-            "id": 11200,
-            "name": "Wiaan Mulder",
-            "rating": 294,
-            "trend": "Flat",
-            "country": "South Africa",
-            "points": 294,
-            "photo": "data/photos/619863.jpg"
+            "id": 587,
+            "name": "Ravindra Jadeja",
+            "rating": 406,
+            "trend": "Down",
+            "country": "India",
+            "points": 406,
+            "photo": "data/photos/616520.jpg"
           },
           {
             "rank": 4,
             "id": 11081,
             "name": "Mehidy Hasan Miraz",
-            "rating": 276,
+            "rating": 271,
             "trend": "Flat",
             "country": "Bangladesh",
-            "points": 276,
+            "points": 271,
             "photo": "data/photos/616461.jpg"
           },
           {
             "rank": 5,
             "id": 9540,
             "name": "Simon Harmer",
-            "rating": 254,
+            "rating": 258,
             "trend": "Flat",
             "country": "South Africa",
-            "points": 254,
+            "points": 258,
             "photo": "data/photos/157480.jpg"
           },
           {
@@ -784,42 +784,42 @@
           },
           {
             "rank": 7,
-            "id": 8095,
-            "name": "Pat Cummins",
-            "rating": 229,
+            "id": 10945,
+            "name": "Washington Sundar",
+            "rating": 238,
             "trend": "Up",
-            "country": "Australia",
-            "points": 229,
-            "photo": "data/photos/352460.jpg"
+            "country": "India",
+            "points": 238,
+            "photo": "data/photos/616522.jpg"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": 8433,
             "name": "Justin Greaves",
             "rating": 229,
-            "trend": "Up",
+            "trend": "Down",
             "country": "West Indies",
             "points": 229,
             "photo": "data/photos/583423.jpg"
           },
           {
-            "rank": 9,
-            "id": 10945,
-            "name": "Washington Sundar",
-            "rating": 227,
+            "rank": 8,
+            "id": 8095,
+            "name": "Pat Cummins",
+            "rating": 229,
             "trend": "Down",
-            "country": "India",
-            "points": 227,
-            "photo": "data/photos/616522.jpg"
+            "country": "Australia",
+            "points": 229,
+            "photo": "data/photos/352460.jpg"
           },
           {
             "rank": 10,
             "id": 9585,
             "name": "Kagiso Rabada",
-            "rating": 220,
-            "trend": "Up",
+            "rating": 221,
+            "trend": "Flat",
             "country": "South Africa",
-            "points": 220,
+            "points": 221,
             "photo": "data/photos/846108.jpg"
           }
         ],
@@ -869,7 +869,7 @@
             "id": 11155,
             "name": "Dipendra Singh Airee",
             "rating": 255,
-            "trend": "Up",
+            "trend": "Flat",
             "country": "Nepal",
             "points": 255,
             "photo": "data/photos/848428.jpg"
@@ -878,38 +878,38 @@
             "rank": 6,
             "id": 12258,
             "name": "Will Jacks",
-            "rating": 253,
-            "trend": "Down",
+            "rating": 243,
+            "trend": "Flat",
             "country": "England",
-            "points": 253,
+            "points": 243,
             "photo": "data/photos/848529.jpg"
           },
           {
             "rank": 7,
-            "id": 7973,
-            "name": "Gerhard Erasmus",
-            "rating": 213,
-            "trend": "Flat",
-            "country": "Namibia",
-            "points": 213,
-            "photo": "data/photos/844986.jpg"
+            "id": 10420,
+            "name": "Sam Curran",
+            "rating": 224,
+            "trend": "Up",
+            "country": "England",
+            "points": 224,
+            "photo": "data/photos/848527.jpg"
           },
           {
             "rank": 8,
-            "id": 10420,
-            "name": "Sam Curran",
-            "rating": 202,
-            "trend": "Up",
-            "country": "England",
-            "points": 202,
-            "photo": "data/photos/848527.jpg"
+            "id": 7973,
+            "name": "Gerhard Erasmus",
+            "rating": 213,
+            "trend": "Down",
+            "country": "Namibia",
+            "points": 213,
+            "photo": "data/photos/844986.jpg"
           },
           {
             "rank": 9,
             "id": 10738,
             "name": "Rashid Khan",
             "rating": 201,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "Afghanistan",
             "points": 201,
             "photo": "data/photos/845423.jpg"
@@ -919,7 +919,7 @@
             "id": 10100,
             "name": "Mitchell Santner",
             "rating": 200,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "New Zealand",
             "points": 200,
             "photo": "data/photos/845505.jpg"
@@ -952,10 +952,10 @@
             "rank": 3,
             "id": 11,
             "name": "South Africa",
-            "rating": 104,
+            "rating": 105,
             "trend": "Flat",
-            "matches": 34,
-            "points": 3547,
+            "matches": 35,
+            "points": 3678,
             "logo": "data/logos/776287.png"
           },
           {
@@ -1012,10 +1012,10 @@
             "rank": 9,
             "id": 6,
             "name": "Bangladesh",
-            "rating": 81,
+            "rating": 80,
             "trend": "Flat",
-            "matches": 41,
-            "points": 3304,
+            "matches": 42,
+            "points": 3358,
             "logo": "data/logos/776210.png"
           },
           {
