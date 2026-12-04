@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:29:27.838Z",
+  "generatedAt": "2026-12-04T17:21:47.164Z",
   "matches": [
     {
       "id": 166703,
@@ -168,7 +168,7 @@
       "battingTeamId": 1759,
       "state": "Stumps",
       "stateTitle": "Stumps",
-      "status": "Day 1: Stumps",
+      "status": "Day 2: Stumps",
       "startTime": 1796284800000,
       "endTime": 1796569200000,
       "venue": {
@@ -193,9 +193,9 @@
         "team1": [
           {
             "id": 1,
-            "runs": 220,
-            "wickets": 1,
-            "overs": 64.4
+            "runs": 434,
+            "wickets": 3,
+            "overs": 121.6
           }
         ],
         "team2": []
@@ -213,7 +213,7 @@
       "battingTeamId": 281,
       "state": "Stumps",
       "stateTitle": "Stumps",
-      "status": "Day 1: Stumps",
+      "status": "Day 2: Stumps - Knights lead by 107 runs",
       "startTime": 1796284800000,
       "endTime": 1796569200000,
       "venue": {
@@ -238,12 +238,25 @@
         "team1": [
           {
             "id": 1,
-            "runs": 268,
-            "wickets": 8,
-            "overs": 86.2
+            "runs": 274,
+            "wickets": 10,
+            "overs": 90.6
+          },
+          {
+            "id": 3,
+            "runs": 48,
+            "wickets": null,
+            "overs": 19.6
           }
         ],
-        "team2": []
+        "team2": [
+          {
+            "id": 2,
+            "runs": 215,
+            "wickets": 10,
+            "overs": 68.3
+          }
+        ]
       },
       "squads": null
     },
@@ -255,10 +268,10 @@
       "format": "TEST",
       "matchType": "Domestic",
       "dayNight": false,
-      "battingTeamId": 89,
+      "battingTeamId": 157,
       "state": "Stumps",
       "stateTitle": "Stumps",
-      "status": "Day 1: Stumps",
+      "status": "Day 2: Stumps - Lions trail by 175 runs",
       "startTime": 1796284800000,
       "endTime": 1796569200000,
       "venue": {
@@ -283,104 +296,59 @@
         "team1": [
           {
             "id": 1,
-            "runs": 262,
-            "wickets": 6,
-            "overs": 73.6
-          }
-        ],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 178220,
-      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "seriesId": 13453,
-      "matchDesc": "1st Match",
-      "format": "ODI",
-      "matchType": "International",
-      "dayNight": false,
-      "battingTeamId": 527,
-      "state": "In Progress",
-      "stateTitle": "In Progress",
-      "status": "Italy need 27 runs",
-      "startTime": 1796354100000,
-      "endTime": 1796382900000,
-      "venue": {
-        "ground": "Tribhuvan University International Cricket Ground",
-        "city": "Kirtipur"
-      },
-      "team1": {
-        "id": 72,
-        "name": "Nepal",
-        "short": "NEP",
-        "imageId": 776331,
-        "logo": "data/logos/776331.png"
-      },
-      "team2": {
-        "id": 527,
-        "name": "Italy",
-        "short": "ITA",
-        "imageId": 776295,
-        "logo": "data/logos/776295.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 157,
+            "runs": 293,
             "wickets": 10,
-            "overs": 46.3
+            "overs": 86.4
           }
         ],
         "team2": [
           {
             "id": 2,
-            "runs": 131,
-            "wickets": 3,
-            "overs": 29.6
+            "runs": 118,
+            "wickets": 2,
+            "overs": 34.6
           }
         ]
       },
       "squads": null
     },
     {
-      "id": 178227,
-      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "seriesId": 13453,
-      "matchDesc": "2nd Match",
+      "id": 147983,
+      "series": "SA v BAN 2026",
+      "seriesId": 11606,
+      "matchDesc": "2nd ODI",
       "format": "ODI",
       "matchType": "International",
       "dayNight": false,
-      "battingTeamId": 44,
+      "battingTeamId": 6,
       "state": "In Progress",
       "stateTitle": "In Progress",
-      "status": "Uganda need 211 runs",
-      "startTime": 1796354100000,
-      "endTime": 1796382900000,
+      "status": "Bangladesh need 304 runs",
+      "startTime": 1796383800000,
+      "endTime": 1796412600000,
       "venue": {
-        "ground": "Mulpani Cricket Ground",
-        "city": "Kathmandu"
+        "ground": "St George's Park",
+        "city": "Gqeberha"
       },
       "team1": {
-        "id": 161,
-        "name": "Namibia",
-        "short": "NAM",
-        "imageId": 776326,
-        "logo": "data/logos/776326.png"
+        "id": 11,
+        "name": "South Africa",
+        "short": "RSA",
+        "imageId": 776287,
+        "logo": "data/logos/776287.png"
       },
       "team2": {
-        "id": 44,
-        "name": "Uganda",
-        "short": "UGA",
-        "imageId": 776233,
-        "logo": "data/logos/776233.png"
+        "id": 6,
+        "name": "Bangladesh",
+        "short": "BAN",
+        "imageId": 776210,
+        "logo": "data/logos/776210.png"
       },
       "scores": {
         "team1": [
           {
             "id": 1,
-            "runs": 262,
+            "runs": 357,
             "wickets": 8,
             "overs": 49.6
           }
@@ -388,9 +356,1254 @@
         "team2": [
           {
             "id": 2,
-            "runs": 52,
+            "runs": 54,
+            "wickets": 3,
+            "overs": 10.1
+          }
+        ]
+      },
+      "squads": null
+    },
+    {
+      "id": 175370,
+      "series": "ILT20 026",
+      "seriesId": 12037,
+      "matchDesc": "18th Match",
+      "format": "T20",
+      "matchType": "League",
+      "dayNight": false,
+      "battingTeamId": 1312,
+      "state": "In Progress",
+      "stateTitle": "In Progress",
+      "status": "Sharjah Warriorz need 67 runs in 34 balls",
+      "startTime": 1796394600000,
+      "endTime": 1796407200000,
+      "venue": {
+        "ground": "Sharjah Cricket Stadium",
+        "city": "Sharjah"
+      },
+      "team1": {
+        "id": 1326,
+        "name": "Desert Vipers",
+        "short": "DV",
+        "imageId": 824994,
+        "logo": "data/logos/824994.png"
+      },
+      "team2": {
+        "id": 1312,
+        "name": "Sharjah Warriorz",
+        "short": "SW",
+        "imageId": 825010,
+        "logo": "data/logos/825010.png"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 164,
+            "wickets": 7,
+            "overs": 19.6
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 98,
+            "wickets": 4,
+            "overs": 14.2
+          }
+        ]
+      },
+      "squads": null
+    },
+    {
+      "id": 178723,
+      "series": "Indian Softball Cricket League 2026",
+      "seriesId": 13593,
+      "matchDesc": "37th Match, Group C",
+      "format": "T20",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": 3773,
+      "state": "In Progress",
+      "stateTitle": "In Progress",
+      "status": "WB Maa Dugga Warriors need 25 runs in 14 balls",
+      "startTime": 1796398200000,
+      "endTime": 1796410800000,
+      "venue": {
+        "ground": "Acharya Stadium",
+        "city": "Bengaluru"
+      },
+      "team1": {
+        "id": 3823,
+        "name": "Delhi Dare Strikers",
+        "short": "DDS",
+        "imageId": 1133002,
+        "logo": "data/logos/1133002.png"
+      },
+      "team2": {
+        "id": 3773,
+        "name": "WB Maa Dugga Warriors",
+        "short": "WBMW",
+        "imageId": 1132995,
+        "logo": "data/logos/1132995.png"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 67,
+            "wickets": 10,
+            "overs": 8.6
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 43,
+            "wickets": 7,
+            "overs": 6.4
+          }
+        ]
+      },
+      "squads": null
+    },
+    {
+      "id": 178231,
+      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
+      "seriesId": 13453,
+      "matchDesc": "3rd Match",
+      "format": "ODI",
+      "matchType": "International",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Dec 05, 03:30 GMT",
+      "startTime": 1796441400000,
+      "endTime": 1796470200000,
+      "venue": {
+        "ground": "Tribhuvan University International Cricket Ground",
+        "city": "Kirtipur"
+      },
+      "team1": {
+        "id": 7,
+        "name": "United Arab Emirates",
+        "short": "UAE",
+        "imageId": 776242,
+        "logo": "data/logos/776242.png"
+      },
+      "team2": {
+        "id": 303,
+        "name": "Jersey",
+        "short": "JER",
+        "imageId": 776300,
+        "logo": "data/logos/776300.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": {
+        "team1": [
+          {
+            "id": 15459,
+            "name": "Vriitya Aravind",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 52666,
+            "name": "Rahul Chopra",
+            "tag": "C",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 6322,
+            "name": "Harpreet Singh Bhatia",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 16083,
+            "name": "Ali Naseer",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 8351,
+            "name": "Akshdeep Nath",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 23016,
+            "name": "Aayan Afzal Khan",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1480190,
+            "name": "Awais Ali Shah",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1464045,
+            "name": "Muhammad Shahdad",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 15655,
+            "name": "Junaid Siddique",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 51662,
+            "name": "Muhammad Rohid Khan",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1447465,
+            "name": "Khuzaima Tanveer",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 15842,
+            "name": "Basil Hameed",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 23191,
+            "name": "Dhruv Parashar",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 53128,
+            "name": "Tanish Suri",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 1471008,
+            "name": "Adeeb Usmani",
+            "tag": null,
+            "role": "WK-Batter"
+          }
+        ],
+        "team2": [
+          {
+            "id": 47010,
+            "name": "Patrick Gouge",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 15085,
+            "name": "Harrison Carlyon",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 41974,
+            "name": "Josh Lawrenson",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 21096,
+            "name": "Zak Tribe",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 15089,
+            "name": "Jonty Jenner",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 15094,
+            "name": "Julius Sumerauer",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 21086,
+            "name": "Charlie Brennan",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1431513,
+            "name": "Stanley Norman",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1455075,
+            "name": "Scott van Breda",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 15082,
+            "name": "Charles Perchard",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1424131,
+            "name": "George Richardson",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 15086,
+            "name": "Jake Dunford",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 15566,
+            "name": "Benjamin Ward",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 21081,
+            "name": "Daniel Birrell",
+            "tag": null,
+            "role": "Bowler"
+          }
+        ]
+      }
+    },
+    {
+      "id": 178240,
+      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
+      "seriesId": 13453,
+      "matchDesc": "4th Match",
+      "format": "ODI",
+      "matchType": "International",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Dec 05, 03:30 GMT",
+      "startTime": 1796441400000,
+      "endTime": 1796470200000,
+      "venue": {
+        "ground": "Mulpani Cricket Ground",
+        "city": "Kathmandu"
+      },
+      "team1": {
+        "id": 298,
+        "name": "Kuwait",
+        "short": "KUW",
+        "imageId": 776312,
+        "logo": "data/logos/776312.png"
+      },
+      "team2": {
+        "id": 26,
+        "name": "Canada",
+        "short": "CAN",
+        "imageId": 776227,
+        "logo": "data/logos/776227.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 185695,
+      "series": "Gelephu Men's T20I Series, 2026",
+      "seriesId": 13769,
+      "matchDesc": "3rd Match",
+      "format": "T20",
+      "matchType": "International",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Dec 05, 04:00 GMT",
+      "startTime": 1796443200000,
+      "endTime": 1796455800000,
+      "venue": {
+        "ground": "Gelephu International Cricket Ground",
+        "city": "Gelephu"
+      },
+      "team1": {
+        "id": 543,
+        "name": "Bahrain",
+        "short": "BHR",
+        "imageId": 172594,
+        "logo": "data/logos/172594.jpg"
+      },
+      "team2": {
+        "id": 555,
+        "name": "Bhutan",
+        "short": "BTN",
+        "imageId": 172607,
+        "logo": "data/logos/172607.jpg"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 185696,
+      "series": "Gelephu Men's T20I Series, 2026",
+      "seriesId": 13769,
+      "matchDesc": "4th Match",
+      "format": "T20",
+      "matchType": "International",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Dec 05, 08:00 GMT",
+      "startTime": 1796457600000,
+      "endTime": 1796470200000,
+      "venue": {
+        "ground": "Gelephu International Cricket Ground",
+        "city": "Gelephu"
+      },
+      "team1": {
+        "id": 4083,
+        "name": "Nepal A",
+        "short": "NEP A",
+        "imageId": 1140001,
+        "logo": "data/logos/1140001.webp"
+      },
+      "team2": {
+        "id": 384,
+        "name": "Thailand",
+        "short": "THAI",
+        "imageId": 172437,
+        "logo": "data/logos/172437.jpg"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 179501,
+      "series": "Super 90 League 2026",
+      "seriesId": 13607,
+      "matchDesc": "4th Match",
+      "format": "T20",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Dec 05, 08:00 GMT",
+      "startTime": 1796457600000,
+      "endTime": 1796470200000,
+      "venue": {
+        "ground": "Gymkhana Club Ground",
+        "city": "Nairobi"
+      },
+      "team1": {
+        "id": 4007,
+        "name": "London Giants",
+        "short": "LG",
+        "imageId": 1136246,
+        "logo": "data/logos/1136246.png"
+      },
+      "team2": {
+        "id": 4018,
+        "name": "Eldoret Tigers",
+        "short": "ET",
+        "imageId": 1136245,
+        "logo": "data/logos/1136245.jpg"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 163003,
+      "series": "WBBL 2026",
+      "seriesId": 12677,
+      "matchDesc": "Final",
+      "format": "T20",
+      "matchType": "Women",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Dec 05, 08:20 GMT",
+      "startTime": 1796458800000,
+      "endTime": 1796471400000,
+      "venue": {
+        "ground": "North Sydney Oval",
+        "city": "Sydney"
+      },
+      "team1": {
+        "id": 361,
+        "name": "Sydney Sixers Women",
+        "short": "SYSW",
+        "imageId": 824990,
+        "logo": "data/logos/824990.png"
+      },
+      "team2": {
+        "id": 360,
+        "name": "Perth Scorchers Women",
+        "short": "PRSW",
+        "imageId": 824984,
+        "logo": "data/logos/824984.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 178733,
+      "series": "Indian Softball Cricket League 2026",
+      "seriesId": 13593,
+      "matchDesc": "38th Match, Group C",
+      "format": "T20",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Dec 05, 09:30 GMT",
+      "startTime": 1796463000000,
+      "endTime": 1796475600000,
+      "venue": {
+        "ground": "Acharya Stadium",
+        "city": "Bengaluru"
+      },
+      "team1": {
+        "id": 3813,
+        "name": "Chola Kings Tamilnadu",
+        "short": "CKT",
+        "imageId": 1133001,
+        "logo": "data/logos/1133001.png"
+      },
+      "team2": {
+        "id": 3807,
+        "name": "Himachal Titans",
+        "short": "HCT",
+        "imageId": 1133000,
+        "logo": "data/logos/1133000.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 179510,
+      "series": "Super 90 League 2026",
+      "seriesId": 13607,
+      "matchDesc": "5th Match",
+      "format": "T20",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Dec 05, 11:00 GMT",
+      "startTime": 1796468400000,
+      "endTime": 1796481000000,
+      "venue": {
+        "ground": "Gymkhana Club Ground",
+        "city": "Nairobi"
+      },
+      "team1": {
+        "id": 3985,
+        "name": "Meru Thunders",
+        "short": "MT",
+        "imageId": 1136248,
+        "logo": "data/logos/1136248.png"
+      },
+      "team2": {
+        "id": 3974,
+        "name": "Punjab Titans",
+        "short": "PT",
+        "imageId": 1136249,
+        "logo": "data/logos/1136249.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 178743,
+      "series": "Indian Softball Cricket League 2026",
+      "seriesId": 13593,
+      "matchDesc": "39th Match, Group C",
+      "format": "T20",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Dec 05, 11:30 GMT",
+      "startTime": 1796470200000,
+      "endTime": 1796482800000,
+      "venue": {
+        "ground": "Acharya Stadium",
+        "city": "Bengaluru"
+      },
+      "team1": {
+        "id": 3773,
+        "name": "WB Maa Dugga Warriors",
+        "short": "WBMW",
+        "imageId": 1132995,
+        "logo": "data/logos/1132995.png"
+      },
+      "team2": {
+        "id": 3783,
+        "name": "Gujarat Gladiators",
+        "short": "GG",
+        "imageId": 1132997,
+        "logo": "data/logos/1132997.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 155673,
+      "series": "England A Women tour of India 2026",
+      "seriesId": 12221,
+      "matchDesc": "3rd unofficial T20I",
+      "format": "T20",
+      "matchType": "Women",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Dec 05, 12:30 GMT",
+      "startTime": 1796473800000,
+      "endTime": 1796486400000,
+      "venue": {
+        "ground": "Maharashtra Cricket Association Stadium",
+        "city": "Pune"
+      },
+      "team1": {
+        "id": 440,
+        "name": "India A Women",
+        "short": "INDWA",
+        "imageId": 776184,
+        "logo": "data/logos/776184.png"
+      },
+      "team2": {
+        "id": 3212,
+        "name": "England A Women",
+        "short": "ENGAW",
+        "imageId": 949008,
+        "logo": "data/logos/949008.webp"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 178751,
+      "series": "Indian Softball Cricket League 2026",
+      "seriesId": 13593,
+      "matchDesc": "40th Match, Group C",
+      "format": "T20",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Dec 05, 13:30 GMT",
+      "startTime": 1796477400000,
+      "endTime": 1796490000000,
+      "venue": {
+        "ground": "Acharya Stadium",
+        "city": "Bengaluru"
+      },
+      "team1": {
+        "id": 3800,
+        "name": "UP Purvanchal",
+        "short": "UPP",
+        "imageId": 1134297,
+        "logo": "data/logos/1134297.png"
+      },
+      "team2": {
+        "id": 3780,
+        "name": "OD Kalinga Knights",
+        "short": "ODK",
+        "imageId": 1132996,
+        "logo": "data/logos/1132996.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 175373,
+      "series": "ILT20 026",
+      "seriesId": 12037,
+      "matchDesc": "19th Match",
+      "format": "T20",
+      "matchType": "League",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Dec 05, 14:30 GMT",
+      "startTime": 1796481000000,
+      "endTime": 1796493600000,
+      "venue": {
+        "ground": "Zayed Cricket Stadium",
+        "city": "Abu Dhabi"
+      },
+      "team1": {
+        "id": 1300,
+        "name": "Abu Dhabi Knight Riders",
+        "short": "ADKR",
+        "imageId": 825011,
+        "logo": "data/logos/825011.png"
+      },
+      "team2": {
+        "id": 1319,
+        "name": "Gulf Giants",
+        "short": "GG",
+        "imageId": 825009,
+        "logo": "data/logos/825009.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 178761,
+      "series": "Indian Softball Cricket League 2026",
+      "seriesId": 13593,
+      "matchDesc": "41st Match, Group C",
+      "format": "T20",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 05, 15:30 GMT",
+      "startTime": 1796484600000,
+      "endTime": 1796497200000,
+      "venue": {
+        "ground": "Acharya Stadium",
+        "city": "Bengaluru"
+      },
+      "team1": {
+        "id": 3813,
+        "name": "Chola Kings Tamilnadu",
+        "short": "CKT",
+        "imageId": 1133001,
+        "logo": "data/logos/1133001.png"
+      },
+      "team2": {
+        "id": 3793,
+        "name": "Assam Rhinos",
+        "short": "ASR",
+        "imageId": 1134300,
+        "logo": "data/logos/1134300.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 178720,
+      "series": "Indian Softball Cricket League 2026",
+      "seriesId": 13593,
+      "matchDesc": "36th Match, Group C",
+      "format": "T20",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": 3783,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Gujarat Gladiators won by 10 wkts",
+      "startTime": 1796391000000,
+      "endTime": 1796403600000,
+      "venue": {
+        "ground": "Acharya Stadium",
+        "city": "Bengaluru"
+      },
+      "team1": {
+        "id": 3780,
+        "name": "OD Kalinga Knights",
+        "short": "ODK",
+        "imageId": 1132996,
+        "logo": "data/logos/1132996.png"
+      },
+      "team2": {
+        "id": 3783,
+        "name": "Gujarat Gladiators",
+        "short": "GG",
+        "imageId": 1132997,
+        "logo": "data/logos/1132997.png"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 30,
+            "wickets": 10,
+            "overs": 7.5
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 31,
+            "wickets": null,
+            "overs": 1.3
+          }
+        ]
+      },
+      "squads": null
+    },
+    {
+      "id": 178713,
+      "series": "Indian Softball Cricket League 2026",
+      "seriesId": 13593,
+      "matchDesc": "35th Match, Group C",
+      "format": "T20",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": 3793,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Assam Rhinos won by 25 runs",
+      "startTime": 1796383800000,
+      "endTime": 1796396400000,
+      "venue": {
+        "ground": "Acharya Stadium",
+        "city": "Bengaluru"
+      },
+      "team1": {
+        "id": 3793,
+        "name": "Assam Rhinos",
+        "short": "ASR",
+        "imageId": 1134300,
+        "logo": "data/logos/1134300.png"
+      },
+      "team2": {
+        "id": 3800,
+        "name": "UP Purvanchal",
+        "short": "UPP",
+        "imageId": 1134297,
+        "logo": "data/logos/1134297.png"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 114,
+            "wickets": 4,
+            "overs": 8.6
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 89,
+            "wickets": 6,
+            "overs": 8.6
+          }
+        ]
+      },
+      "squads": null
+    },
+    {
+      "id": 165421,
+      "series": "Syed Mushtaq Ali Trophy Elite 2026",
+      "seriesId": 12420,
+      "matchDesc": "11th Match, Super League, Group B",
+      "format": "T20",
+      "matchType": "League",
+      "dayNight": false,
+      "battingTeamId": 171,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Rajasthan won by 3 wkts",
+      "startTime": 1796382000000,
+      "endTime": 1796394600000,
+      "venue": {
+        "ground": "Vidarbha Cricket Association Ground, Civil Lines",
+        "city": "Nagpur"
+      },
+      "team1": {
+        "id": 95,
+        "name": "Mumbai",
+        "short": "MUM",
+        "imageId": 172187,
+        "logo": "data/logos/172187.jpg"
+      },
+      "team2": {
+        "id": 171,
+        "name": "Rajasthan",
+        "short": "RAJ",
+        "imageId": 172239,
+        "logo": "data/logos/172239.jpg"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 206,
+            "wickets": 10,
+            "overs": 19.4
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 208,
+            "wickets": 7,
+            "overs": 19.1
+          }
+        ]
+      },
+      "squads": null
+    },
+    {
+      "id": 165431,
+      "series": "Syed Mushtaq Ali Trophy Elite 2026",
+      "seriesId": 12420,
+      "matchDesc": "12th Match, Super League, Group A",
+      "format": "T20",
+      "matchType": "League",
+      "dayNight": false,
+      "battingTeamId": 81,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Delhi won by 6 wkts",
+      "startTime": 1796382000000,
+      "endTime": 1796394600000,
+      "venue": {
+        "ground": "Vidarbha Cricket Association Stadium, Jamtha",
+        "city": "Nagpur"
+      },
+      "team1": {
+        "id": 244,
+        "name": "Kerala",
+        "short": "KER",
+        "imageId": 172297,
+        "logo": "data/logos/172297.jpg"
+      },
+      "team2": {
+        "id": 81,
+        "name": "Delhi",
+        "short": "DEL",
+        "imageId": 172175,
+        "logo": "data/logos/172175.jpg"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 173,
+            "wickets": 8,
+            "overs": 19.6
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 175,
+            "wickets": 4,
+            "overs": 14.4
+          }
+        ]
+      },
+      "squads": null
+    },
+    {
+      "id": 179498,
+      "series": "Super 90 League 2026",
+      "seriesId": 13607,
+      "matchDesc": "3rd Match",
+      "format": "T20",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": 4029,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Haryana Warriors won by 45 runs",
+      "startTime": 1796382000000,
+      "endTime": 1796394600000,
+      "venue": {
+        "ground": "Gymkhana Club Ground",
+        "city": "Nairobi"
+      },
+      "team1": {
+        "id": 4029,
+        "name": "Haryana Warriors",
+        "short": "HW",
+        "imageId": 1136244,
+        "logo": "data/logos/1136244.png"
+      },
+      "team2": {
+        "id": 3963,
+        "name": "Delhi Royals",
+        "short": "DR",
+        "imageId": 1136250,
+        "logo": "data/logos/1136250.png"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 210,
             "wickets": 2,
-            "overs": 16.6
+            "overs": 14.6
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 165,
+            "wickets": 5,
+            "overs": 14.6
+          }
+        ]
+      },
+      "squads": null
+    },
+    {
+      "id": 178710,
+      "series": "Indian Softball Cricket League 2026",
+      "seriesId": 13593,
+      "matchDesc": "34th Match, Group C",
+      "format": "T20",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": 3823,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Delhi Dare Strikers won by 7 runs",
+      "startTime": 1796376600000,
+      "endTime": 1796389200000,
+      "venue": {
+        "ground": "Acharya Stadium",
+        "city": "Bengaluru"
+      },
+      "team1": {
+        "id": 3823,
+        "name": "Delhi Dare Strikers",
+        "short": "DDS",
+        "imageId": 1133002,
+        "logo": "data/logos/1133002.png"
+      },
+      "team2": {
+        "id": 3813,
+        "name": "Chola Kings Tamilnadu",
+        "short": "CKT",
+        "imageId": 1133001,
+        "logo": "data/logos/1133001.png"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 92,
+            "wickets": 6,
+            "overs": 8.6
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 85,
+            "wickets": 9,
+            "overs": 8.6
+          }
+        ]
+      },
+      "squads": null
+    },
+    {
+      "id": 178123,
+      "series": "England Lions tour of South Africa, 2026",
+      "seriesId": 13441,
+      "matchDesc": "2nd Unofficial ODI",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": 268,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "South Africa A won by 4 wkts",
+      "startTime": 1796371200000,
+      "endTime": 1796400000000,
+      "venue": {
+        "ground": "Boland Park",
+        "city": "Paarl"
+      },
+      "team1": {
+        "id": 42,
+        "name": "England Lions",
+        "short": "ENGA",
+        "imageId": 776239,
+        "logo": "data/logos/776239.png"
+      },
+      "team2": {
+        "id": 268,
+        "name": "South Africa A",
+        "short": "RSAA",
+        "imageId": 776296,
+        "logo": "data/logos/776296.png"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 251,
+            "wickets": 10,
+            "overs": 49.4
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 252,
+            "wickets": 6,
+            "overs": 39.6
+          }
+        ]
+      },
+      "squads": null
+    },
+    {
+      "id": 179487,
+      "series": "Super 90 League 2026",
+      "seriesId": 13607,
+      "matchDesc": "2nd Match",
+      "format": "T20",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": 3996,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Nairobi Lions won by 14 runs",
+      "startTime": 1796371200000,
+      "endTime": 1796383800000,
+      "venue": {
+        "ground": "Gymkhana Club Ground",
+        "city": "Nairobi"
+      },
+      "team1": {
+        "id": 3996,
+        "name": "Nairobi Lions",
+        "short": "NL",
+        "imageId": 1136247,
+        "logo": "data/logos/1136247.png"
+      },
+      "team2": {
+        "id": 4007,
+        "name": "London Giants",
+        "short": "LG",
+        "imageId": 1136246,
+        "logo": "data/logos/1136246.png"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 168,
+            "wickets": 3,
+            "overs": 14.6
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 154,
+            "wickets": 6,
+            "overs": 14.6
+          }
+        ]
+      },
+      "squads": null
+    },
+    {
+      "id": 185694,
+      "series": "Gelephu Men's T20I Series, 2026",
+      "seriesId": 13769,
+      "matchDesc": "2nd Match",
+      "format": "T20",
+      "matchType": "International",
+      "dayNight": false,
+      "battingTeamId": 384,
+      "state": "Complete",
+      "stateTitle": "THAI Won",
+      "status": "Thailand won by 6 wkts",
+      "startTime": 1796369400000,
+      "endTime": 1796382000000,
+      "venue": {
+        "ground": "Gelephu International Cricket Ground",
+        "city": "Gelephu"
+      },
+      "team1": {
+        "id": 563,
+        "name": "Maldives",
+        "short": "MDV",
+        "imageId": 172615,
+        "logo": "data/logos/172615.jpg"
+      },
+      "team2": {
+        "id": 384,
+        "name": "Thailand",
+        "short": "THAI",
+        "imageId": 172437,
+        "logo": "data/logos/172437.jpg"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 67,
+            "wickets": 10,
+            "overs": 12.5
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 70,
+            "wickets": 4,
+            "overs": 12.1
           }
         ]
       },
@@ -405,9 +1618,9 @@
       "matchType": "League",
       "dayNight": false,
       "battingTeamId": 241,
-      "state": "In Progress",
-      "stateTitle": "In Progress",
-      "status": "Andhra need 41 runs in 27 balls",
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Andhra won by 5 wkts",
       "startTime": 1796362200000,
       "endTime": 1796374800000,
       "venue": {
@@ -440,9 +1653,9 @@
         "team2": [
           {
             "id": 2,
-            "runs": 163,
-            "wickets": 4,
-            "overs": 15.3
+            "runs": 204,
+            "wickets": 5,
+            "overs": 19.1
           }
         ]
       },
@@ -457,8 +1670,8 @@
       "matchType": "League",
       "dayNight": false,
       "battingTeamId": 170,
-      "state": "In Progress",
-      "stateTitle": "In Progress",
+      "state": "Complete",
+      "stateTitle": "BRD Won",
       "status": "Baroda won by 7 wkts",
       "startTime": 1796362200000,
       "endTime": 1796374800000,
@@ -501,697 +1714,6 @@
       "squads": null
     },
     {
-      "id": 185694,
-      "series": "Gelephu Men's T20I Series, 2026",
-      "seriesId": 13769,
-      "matchDesc": "2nd Match",
-      "format": "T20",
-      "matchType": "International",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Toss",
-      "stateTitle": "Toss",
-      "status": "Maldives opt to bat",
-      "startTime": 1796371200000,
-      "endTime": 1796383800000,
-      "venue": {
-        "ground": "Gelephu International Cricket Ground",
-        "city": "Gelephu"
-      },
-      "team1": {
-        "id": 563,
-        "name": "Maldives",
-        "short": "MDV",
-        "imageId": 172615,
-        "logo": "data/logos/172615.jpg"
-      },
-      "team2": {
-        "id": 384,
-        "name": "Thailand",
-        "short": "THAI",
-        "imageId": 172437,
-        "logo": "data/logos/172437.jpg"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 178123,
-      "series": "England Lions tour of South Africa, 2026",
-      "seriesId": 13441,
-      "matchDesc": "2nd Unofficial ODI",
-      "format": "ODI",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": 42,
-      "state": "In Progress",
-      "stateTitle": "In Progress",
-      "status": "South Africa A opt to bowl",
-      "startTime": 1796371200000,
-      "endTime": 1796400000000,
-      "venue": {
-        "ground": "Boland Park",
-        "city": "Paarl"
-      },
-      "team1": {
-        "id": 42,
-        "name": "England Lions",
-        "short": "ENGA",
-        "imageId": 776239,
-        "logo": "data/logos/776239.png"
-      },
-      "team2": {
-        "id": 268,
-        "name": "South Africa A",
-        "short": "RSAA",
-        "imageId": 776296,
-        "logo": "data/logos/776296.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 26,
-            "wickets": null,
-            "overs": 4.6
-          }
-        ],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 179487,
-      "series": "Super 90 League 2026",
-      "seriesId": 13607,
-      "matchDesc": "2nd Match",
-      "format": "T20",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Toss",
-      "stateTitle": "Toss",
-      "status": "London Giants opt to bowl",
-      "startTime": 1796371200000,
-      "endTime": 1796383800000,
-      "venue": {
-        "ground": "Gymkhana Club Ground",
-        "city": "Nairobi"
-      },
-      "team1": {
-        "id": 3996,
-        "name": "Nairobi Lions",
-        "short": "NL",
-        "imageId": 1136247,
-        "logo": "data/logos/1136247.png"
-      },
-      "team2": {
-        "id": 4007,
-        "name": "London Giants",
-        "short": "LG",
-        "imageId": 1136246,
-        "logo": "data/logos/1136246.png"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 178710,
-      "series": "Indian Softball Cricket League 2026",
-      "seriesId": 13593,
-      "matchDesc": "34th Match, Group C",
-      "format": "T20",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 04, 09:30 GMT",
-      "startTime": 1796376600000,
-      "endTime": 1796389200000,
-      "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru"
-      },
-      "team1": {
-        "id": 3813,
-        "name": "Chola Kings Tamilnadu",
-        "short": "CKT",
-        "imageId": 1133001,
-        "logo": "data/logos/1133001.png"
-      },
-      "team2": {
-        "id": 3823,
-        "name": "Delhi Dare Strikers",
-        "short": "DDS",
-        "imageId": 1133002,
-        "logo": "data/logos/1133002.png"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 165421,
-      "series": "Syed Mushtaq Ali Trophy Elite 2026",
-      "seriesId": 12420,
-      "matchDesc": "11th Match, Super League, Group B",
-      "format": "T20",
-      "matchType": "League",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 04, 11:00 GMT",
-      "startTime": 1796382000000,
-      "endTime": 1796394600000,
-      "venue": {
-        "ground": "Vidarbha Cricket Association Ground, Civil Lines",
-        "city": "Nagpur"
-      },
-      "team1": {
-        "id": 171,
-        "name": "Rajasthan",
-        "short": "RAJ",
-        "imageId": 172239,
-        "logo": "data/logos/172239.jpg"
-      },
-      "team2": {
-        "id": 95,
-        "name": "Mumbai",
-        "short": "MUM",
-        "imageId": 172187,
-        "logo": "data/logos/172187.jpg"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 165431,
-      "series": "Syed Mushtaq Ali Trophy Elite 2026",
-      "seriesId": 12420,
-      "matchDesc": "12th Match, Super League, Group A",
-      "format": "T20",
-      "matchType": "League",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 04, 11:00 GMT",
-      "startTime": 1796382000000,
-      "endTime": 1796394600000,
-      "venue": {
-        "ground": "Vidarbha Cricket Association Stadium, Jamtha",
-        "city": "Nagpur"
-      },
-      "team1": {
-        "id": 81,
-        "name": "Delhi",
-        "short": "DEL",
-        "imageId": 172175,
-        "logo": "data/logos/172175.jpg"
-      },
-      "team2": {
-        "id": 244,
-        "name": "Kerala",
-        "short": "KER",
-        "imageId": 172297,
-        "logo": "data/logos/172297.jpg"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 179498,
-      "series": "Super 90 League 2026",
-      "seriesId": 13607,
-      "matchDesc": "3rd Match",
-      "format": "T20",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 04, 11:00 GMT",
-      "startTime": 1796382000000,
-      "endTime": 1796394600000,
-      "venue": {
-        "ground": "Gymkhana Club Ground",
-        "city": "Nairobi"
-      },
-      "team1": {
-        "id": 4029,
-        "name": "Haryana Warriors",
-        "short": "HW",
-        "imageId": 1136244,
-        "logo": "data/logos/1136244.png"
-      },
-      "team2": {
-        "id": 3963,
-        "name": "Delhi Royals",
-        "short": "DR",
-        "imageId": 1136250,
-        "logo": "data/logos/1136250.png"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 147983,
-      "series": "SA v BAN 2026",
-      "seriesId": 11606,
-      "matchDesc": "2nd ODI",
-      "format": "ODI",
-      "matchType": "International",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 04, 11:30 GMT",
-      "startTime": 1796383800000,
-      "endTime": 1796412600000,
-      "venue": {
-        "ground": "St George's Park",
-        "city": "Gqeberha"
-      },
-      "team1": {
-        "id": 11,
-        "name": "South Africa",
-        "short": "RSA",
-        "imageId": 776287,
-        "logo": "data/logos/776287.png"
-      },
-      "team2": {
-        "id": 6,
-        "name": "Bangladesh",
-        "short": "BAN",
-        "imageId": 776210,
-        "logo": "data/logos/776210.png"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 178713,
-      "series": "Indian Softball Cricket League 2026",
-      "seriesId": 13593,
-      "matchDesc": "35th Match, Group C",
-      "format": "T20",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 04, 11:30 GMT",
-      "startTime": 1796383800000,
-      "endTime": 1796396400000,
-      "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru"
-      },
-      "team1": {
-        "id": 3800,
-        "name": "UP Purvanchal",
-        "short": "UPP",
-        "imageId": 1134297,
-        "logo": "data/logos/1134297.png"
-      },
-      "team2": {
-        "id": 3793,
-        "name": "Assam Rhinos",
-        "short": "ASR",
-        "imageId": 1134300,
-        "logo": "data/logos/1134300.png"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 178720,
-      "series": "Indian Softball Cricket League 2026",
-      "seriesId": 13593,
-      "matchDesc": "36th Match, Group C",
-      "format": "T20",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 04, 13:30 GMT",
-      "startTime": 1796391000000,
-      "endTime": 1796403600000,
-      "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru"
-      },
-      "team1": {
-        "id": 3783,
-        "name": "Gujarat Gladiators",
-        "short": "GG",
-        "imageId": 1132997,
-        "logo": "data/logos/1132997.png"
-      },
-      "team2": {
-        "id": 3780,
-        "name": "OD Kalinga Knights",
-        "short": "ODK",
-        "imageId": 1132996,
-        "logo": "data/logos/1132996.png"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 175370,
-      "series": "ILT20 026",
-      "seriesId": 12037,
-      "matchDesc": "18th Match",
-      "format": "T20",
-      "matchType": "League",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 04, 14:30 GMT",
-      "startTime": 1796394600000,
-      "endTime": 1796407200000,
-      "venue": {
-        "ground": "Sharjah Cricket Stadium",
-        "city": "Sharjah"
-      },
-      "team1": {
-        "id": 1312,
-        "name": "Sharjah Warriorz",
-        "short": "SW",
-        "imageId": 825010,
-        "logo": "data/logos/825010.png"
-      },
-      "team2": {
-        "id": 1326,
-        "name": "Desert Vipers",
-        "short": "DV",
-        "imageId": 824994,
-        "logo": "data/logos/824994.png"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 178723,
-      "series": "Indian Softball Cricket League 2026",
-      "seriesId": 13593,
-      "matchDesc": "37th Match, Group C",
-      "format": "T20",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 04, 15:30 GMT",
-      "startTime": 1796398200000,
-      "endTime": 1796410800000,
-      "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru"
-      },
-      "team1": {
-        "id": 3773,
-        "name": "WB Maa Dugga Warriors",
-        "short": "WBMW",
-        "imageId": 1132995,
-        "logo": "data/logos/1132995.png"
-      },
-      "team2": {
-        "id": 3823,
-        "name": "Delhi Dare Strikers",
-        "short": "DDS",
-        "imageId": 1133002,
-        "logo": "data/logos/1133002.png"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 178231,
-      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "seriesId": 13453,
-      "matchDesc": "3rd Match",
-      "format": "ODI",
-      "matchType": "International",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
-      "status": "Match starts at Dec 05, 03:15 GMT",
-      "startTime": 1796440500000,
-      "endTime": 1796469300000,
-      "venue": {
-        "ground": "Tribhuvan University International Cricket Ground",
-        "city": "Kirtipur"
-      },
-      "team1": {
-        "id": 7,
-        "name": "United Arab Emirates",
-        "short": "UAE",
-        "imageId": 776242,
-        "logo": "data/logos/776242.png"
-      },
-      "team2": {
-        "id": 303,
-        "name": "Jersey",
-        "short": "JER",
-        "imageId": 776300,
-        "logo": "data/logos/776300.png"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 178240,
-      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "seriesId": 13453,
-      "matchDesc": "4th Match",
-      "format": "ODI",
-      "matchType": "International",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
-      "status": "Match starts at Dec 05, 03:15 GMT",
-      "startTime": 1796440500000,
-      "endTime": 1796469300000,
-      "venue": {
-        "ground": "Mulpani Cricket Ground",
-        "city": "Kathmandu"
-      },
-      "team1": {
-        "id": 298,
-        "name": "Kuwait",
-        "short": "KUW",
-        "imageId": 776312,
-        "logo": "data/logos/776312.png"
-      },
-      "team2": {
-        "id": 26,
-        "name": "Canada",
-        "short": "CAN",
-        "imageId": 776227,
-        "logo": "data/logos/776227.png"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 185695,
-      "series": "Gelephu Men's T20I Series, 2026",
-      "seriesId": 13769,
-      "matchDesc": "3rd Match",
-      "format": "T20",
-      "matchType": "International",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
-      "status": "Match starts at Dec 05, 03:30 GMT",
-      "startTime": 1796443200000,
-      "endTime": 1796455800000,
-      "venue": {
-        "ground": "Gelephu International Cricket Ground",
-        "city": "Gelephu"
-      },
-      "team1": {
-        "id": 543,
-        "name": "Bahrain",
-        "short": "BHR",
-        "imageId": 172594,
-        "logo": "data/logos/172594.jpg"
-      },
-      "team2": {
-        "id": 555,
-        "name": "Bhutan",
-        "short": "BTN",
-        "imageId": 172607,
-        "logo": "data/logos/172607.jpg"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 185696,
-      "series": "Gelephu Men's T20I Series, 2026",
-      "seriesId": 13769,
-      "matchDesc": "4th Match",
-      "format": "T20",
-      "matchType": "International",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
-      "status": "Match starts at Dec 05, 07:30 GMT",
-      "startTime": 1796457600000,
-      "endTime": 1796470200000,
-      "venue": {
-        "ground": "Gelephu International Cricket Ground",
-        "city": "Gelephu"
-      },
-      "team1": {
-        "id": 4083,
-        "name": "Nepal A",
-        "short": "NEP A",
-        "imageId": 1140001,
-        "logo": "data/logos/1140001.webp"
-      },
-      "team2": {
-        "id": 384,
-        "name": "Thailand",
-        "short": "THAI",
-        "imageId": 172437,
-        "logo": "data/logos/172437.jpg"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 179501,
-      "series": "Super 90 League 2026",
-      "seriesId": 13607,
-      "matchDesc": "4th Match",
-      "format": "T20",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
-      "status": "Match starts at Dec 05, 08:00 GMT",
-      "startTime": 1796457600000,
-      "endTime": 1796470200000,
-      "venue": {
-        "ground": "Gymkhana Club Ground",
-        "city": "Nairobi"
-      },
-      "team1": {
-        "id": 4007,
-        "name": "London Giants",
-        "short": "LG",
-        "imageId": 1136246,
-        "logo": "data/logos/1136246.png"
-      },
-      "team2": {
-        "id": 4018,
-        "name": "Eldoret Tigers",
-        "short": "ET",
-        "imageId": 1136245,
-        "logo": "data/logos/1136245.jpg"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
-      "id": 163003,
-      "series": "WBBL 2026",
-      "seriesId": 12677,
-      "matchDesc": "Final",
-      "format": "T20",
-      "matchType": "Women",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
-      "status": "Match starts at Dec 05, 08:20 GMT",
-      "startTime": 1796458800000,
-      "endTime": 1796471400000,
-      "venue": {
-        "ground": "North Sydney Oval",
-        "city": "Sydney"
-      },
-      "team1": {
-        "id": 361,
-        "name": "Sydney Sixers Women",
-        "short": "SYSW",
-        "imageId": 824990,
-        "logo": "data/logos/824990.png"
-      },
-      "team2": {
-        "id": 360,
-        "name": "Perth Scorchers Women",
-        "short": "PRSW",
-        "imageId": 824984,
-        "logo": "data/logos/824984.png"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
       "id": 185693,
       "series": "Gelephu Men's T20I Series, 2026",
       "seriesId": 13769,
@@ -1201,7 +1723,7 @@
       "dayNight": false,
       "battingTeamId": 4083,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "NEP A Won",
       "status": "Nepal A won by 99 runs",
       "startTime": 1796356800000,
       "endTime": 1796369400000,
@@ -1244,6 +1766,110 @@
       "squads": null
     },
     {
+      "id": 178220,
+      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
+      "seriesId": 13453,
+      "matchDesc": "1st Match",
+      "format": "ODI",
+      "matchType": "International",
+      "dayNight": false,
+      "battingTeamId": 527,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Italy won by 7 wkts",
+      "startTime": 1796354100000,
+      "endTime": 1796382900000,
+      "venue": {
+        "ground": "Tribhuvan University International Cricket Ground",
+        "city": "Kirtipur"
+      },
+      "team1": {
+        "id": 72,
+        "name": "Nepal",
+        "short": "NEP",
+        "imageId": 776331,
+        "logo": "data/logos/776331.png"
+      },
+      "team2": {
+        "id": 527,
+        "name": "Italy",
+        "short": "ITA",
+        "imageId": 776295,
+        "logo": "data/logos/776295.png"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 157,
+            "wickets": 10,
+            "overs": 46.3
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 158,
+            "wickets": 3,
+            "overs": 34.2
+          }
+        ]
+      },
+      "squads": null
+    },
+    {
+      "id": 178227,
+      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
+      "seriesId": 13453,
+      "matchDesc": "2nd Match",
+      "format": "ODI",
+      "matchType": "International",
+      "dayNight": false,
+      "battingTeamId": 161,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Namibia won by 108 runs",
+      "startTime": 1796354100000,
+      "endTime": 1796382900000,
+      "venue": {
+        "ground": "Mulpani Cricket Ground",
+        "city": "Kathmandu"
+      },
+      "team1": {
+        "id": 161,
+        "name": "Namibia",
+        "short": "NAM",
+        "imageId": 776326,
+        "logo": "data/logos/776326.png"
+      },
+      "team2": {
+        "id": 44,
+        "name": "Uganda",
+        "short": "UGA",
+        "imageId": 776233,
+        "logo": "data/logos/776233.png"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 262,
+            "wickets": 8,
+            "overs": 49.6
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 154,
+            "wickets": 10,
+            "overs": 40.3
+          }
+        ]
+      },
+      "squads": null
+    },
+    {
       "id": 178703,
       "series": "Indian Softball Cricket League 2026",
       "seriesId": 13593,
@@ -1253,7 +1879,7 @@
       "dayNight": false,
       "battingTeamId": 3800,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "UPP Won",
       "status": "UP Purvanchal won by 3 wkts",
       "startTime": 1796311800000,
       "endTime": 1796324400000,
@@ -1305,7 +1931,7 @@
       "dayNight": false,
       "battingTeamId": 1300,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "ADKR Won",
       "status": "Abu Dhabi Knight Riders won by 4 wkts",
       "startTime": 1796308200000,
       "endTime": 1796320800000,
@@ -1342,370 +1968,6 @@
             "runs": 156,
             "wickets": 6,
             "overs": 19.2
-          }
-        ]
-      },
-      "squads": null
-    },
-    {
-      "id": 178693,
-      "series": "Indian Softball Cricket League 2026",
-      "seriesId": 13593,
-      "matchDesc": "32nd Match, Group C",
-      "format": "T20",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": 3783,
-      "state": "Complete",
-      "stateTitle": "Complete",
-      "status": "Gujarat Gladiators won by 10 wkts",
-      "startTime": 1796304600000,
-      "endTime": 1796317200000,
-      "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru"
-      },
-      "team1": {
-        "id": 3793,
-        "name": "Assam Rhinos",
-        "short": "ASR",
-        "imageId": 1134300,
-        "logo": "data/logos/1134300.png"
-      },
-      "team2": {
-        "id": 3783,
-        "name": "Gujarat Gladiators",
-        "short": "GG",
-        "imageId": 1132997,
-        "logo": "data/logos/1132997.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 33,
-            "wickets": 8,
-            "overs": 8.6
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 36,
-            "wickets": null,
-            "overs": 1.6
-          }
-        ]
-      },
-      "squads": null
-    },
-    {
-      "id": 155826,
-      "series": "England Women U19 tour of India 2026",
-      "seriesId": 12232,
-      "matchDesc": "4th unofficial T20I",
-      "format": "T20",
-      "matchType": "Women",
-      "dayNight": false,
-      "battingTeamId": 1356,
-      "state": "Complete",
-      "stateTitle": "Complete",
-      "status": "India Women U19 won by 7 wkts",
-      "startTime": 1796301000000,
-      "endTime": 1796313600000,
-      "venue": {
-        "ground": "CB Patel International Cricket Stadium",
-        "city": "Surat"
-      },
-      "team1": {
-        "id": 1398,
-        "name": "England Women U19",
-        "short": "ENGWU19",
-        "imageId": 776249,
-        "logo": "data/logos/776249.png"
-      },
-      "team2": {
-        "id": 1356,
-        "name": "India Women U19",
-        "short": "INDWU19",
-        "imageId": 776185,
-        "logo": "data/logos/776185.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 100,
-            "wickets": 10,
-            "overs": 18.5
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 103,
-            "wickets": 3,
-            "overs": 12.6
-          }
-        ]
-      },
-      "squads": null
-    },
-    {
-      "id": 155662,
-      "series": "England A Women tour of India 2026",
-      "seriesId": 12221,
-      "matchDesc": "2nd unofficial T20I",
-      "format": "T20",
-      "matchType": "Women",
-      "dayNight": false,
-      "battingTeamId": 440,
-      "state": "Complete",
-      "stateTitle": "Complete",
-      "status": "India A Women won by 94 runs",
-      "startTime": 1796301000000,
-      "endTime": 1796313600000,
-      "venue": {
-        "ground": "Maharashtra Cricket Association Stadium",
-        "city": "Pune"
-      },
-      "team1": {
-        "id": 440,
-        "name": "India A Women",
-        "short": "INDWA",
-        "imageId": 776184,
-        "logo": "data/logos/776184.png"
-      },
-      "team2": {
-        "id": 3212,
-        "name": "England A Women",
-        "short": "ENGAW",
-        "imageId": 949008,
-        "logo": "data/logos/949008.webp"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 217,
-            "wickets": 8,
-            "overs": 19.6
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 123,
-            "wickets": 9,
-            "overs": 19.6
-          }
-        ]
-      },
-      "squads": null
-    },
-    {
-      "id": 178683,
-      "series": "Indian Softball Cricket League 2026",
-      "seriesId": 13593,
-      "matchDesc": "31st Match, Group C",
-      "format": "T20",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": 3780,
-      "state": "Complete",
-      "stateTitle": "Complete",
-      "status": "OD Kalinga Knights won by 7 wkts",
-      "startTime": 1796297400000,
-      "endTime": 1796310000000,
-      "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru"
-      },
-      "team1": {
-        "id": 3773,
-        "name": "WB Maa Dugga Warriors",
-        "short": "WBMW",
-        "imageId": 1132995,
-        "logo": "data/logos/1132995.png"
-      },
-      "team2": {
-        "id": 3780,
-        "name": "OD Kalinga Knights",
-        "short": "ODK",
-        "imageId": 1132996,
-        "logo": "data/logos/1132996.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 97,
-            "wickets": 5,
-            "overs": 8.6
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 99,
-            "wickets": 3,
-            "overs": 8.2
-          }
-        ]
-      },
-      "squads": null
-    },
-    {
-      "id": 179479,
-      "series": "Super 90 League 2026",
-      "seriesId": 13607,
-      "matchDesc": "1st Match",
-      "format": "T20",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": 3963,
-      "state": "Complete",
-      "stateTitle": "DR Won",
-      "status": "Delhi Royals won by 4 wkts",
-      "startTime": 1796295600000,
-      "endTime": 1796308200000,
-      "venue": {
-        "ground": "Gymkhana Club Ground",
-        "city": "Nairobi"
-      },
-      "team1": {
-        "id": 3974,
-        "name": "Punjab Titans",
-        "short": "PT",
-        "imageId": 1136249,
-        "logo": "data/logos/1136249.png"
-      },
-      "team2": {
-        "id": 3963,
-        "name": "Delhi Royals",
-        "short": "DR",
-        "imageId": 1136250,
-        "logo": "data/logos/1136250.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 170,
-            "wickets": 6,
-            "overs": 14.6
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 171,
-            "wickets": 6,
-            "overs": 14.1
-          }
-        ]
-      },
-      "squads": null
-    },
-    {
-      "id": 178681,
-      "series": "Indian Softball Cricket League 2026",
-      "seriesId": 13593,
-      "matchDesc": "30th Match, Super 16 (B2 V B4)",
-      "format": "T20",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": 3693,
-      "state": "Complete",
-      "stateTitle": "Complete",
-      "status": "Andhra Warriors won by 23 runs",
-      "startTime": 1796290200000,
-      "endTime": 1796302800000,
-      "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru"
-      },
-      "team1": {
-        "id": 3693,
-        "name": "Andhra Warriors",
-        "short": "ANDW",
-        "imageId": 1132994,
-        "logo": "data/logos/1132994.png"
-      },
-      "team2": {
-        "id": 3763,
-        "name": "Chandigarh Royal Strikers",
-        "short": "CRS",
-        "imageId": 1132986,
-        "logo": "data/logos/1132986.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 87,
-            "wickets": 6,
-            "overs": 8.6
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 64,
-            "wickets": 7,
-            "overs": 8.6
-          }
-        ]
-      },
-      "squads": null
-    },
-    {
-      "id": 162993,
-      "series": "WBBL 2026",
-      "seriesId": 12677,
-      "matchDesc": "Challenger",
-      "format": "T20",
-      "matchType": "Women",
-      "dayNight": false,
-      "battingTeamId": 360,
-      "state": "Complete",
-      "stateTitle": "Complete",
-      "status": "Match tied (Perth Scorchers Women won the super over)",
-      "startTime": 1796285400000,
-      "endTime": 1796298000000,
-      "venue": {
-        "ground": "W.A.C.A. Ground",
-        "city": "Perth"
-      },
-      "team1": {
-        "id": 360,
-        "name": "Perth Scorchers Women",
-        "short": "PRSW",
-        "imageId": 824984,
-        "logo": "data/logos/824984.png"
-      },
-      "team2": {
-        "id": 356,
-        "name": "Brisbane Heat Women",
-        "short": "BRHW",
-        "imageId": 824980,
-        "logo": "data/logos/824980.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 199,
-            "wickets": 2,
-            "overs": 19.6
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 199,
-            "wickets": 6,
-            "overs": 19.6
           }
         ]
       },
